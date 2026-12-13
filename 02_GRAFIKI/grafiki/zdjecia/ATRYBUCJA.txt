@@ -1,0 +1,40 @@
+foto_m42: Bilby; CC BY 3.0; https://commons.wikimedia.org/wiki/File:Rikenon_50mm_F2_M42_Mount_from_rear.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+canon_ef: Melvin Pao; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:EF-lens-mount.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+nikon_f: Jacek Halicki; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:2023_Nikon_bagnet_F.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+sony_e: Kulmalukko; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Sony_E_mount.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+statyw: Andrew Pertsev; CC0 1.0; https://commons.wikimedia.org/wiki/File:Screw_Head_-_Tripod_screw-01.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+mikro: Christophe.Finot; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Objectifs_microscope.JPG; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+elektro: Leotard; CC0 1.0; https://commons.wikimedia.org/wiki/File:Cable_glands06.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+kulowa: Glenn McKechnie; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:BallScrewNut-showing-balls-recirculating-tubes.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+hydraulika: Jstapko; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Hydraulic_hose_fittings.JPG; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+rowery: RoySmith; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Left-handed_thread_on_bicycle_pedal.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+rury: Ghasemimoshref; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Plumbing_fittings.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+optyka: Halfblue; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Eyepiece_three_types.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+pneumatyka: Anthony Appleyard; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Aa_pneumaticdrill_hosecoupling_01.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+gazy: Evil Monkey; CC BY 2.5; https://commons.wikimedia.org/wiki/File:LPG_cylinders.JPG; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+auto: Aidan Wojtas; CC BY-SA 2.0; https://commons.wikimedia.org/wiki/File:Spark_plugs.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+napedy: carrotmadman6; CC BY 2.0; https://commons.wikimedia.org/wiki/File:Lead_Screw_(5013810086).jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+elektro_m16: Phiarc; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:M16_cable_gland.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+tr: Archiumtechnica; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Gewindespindel_mit_Flanschmutter.JPG; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+acme: Yannick Trottier (Ytrottier); CC BY 2.5; https://commons.wikimedia.org/wiki/File:Acme_thread.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+jic: PRR; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:JIC-37deg-Ford1967.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+nikon_z: Phiarc; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Nikon_Z-mount_detail.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+leica_m39: Rama; CC BY-SA 2.0 FR; https://commons.wikimedia.org/wiki/File:Leica_IIIf_M39_mount_mg_3792.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+pentax_k: Alex van Essen; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Auto_Revuenon_MC_28mm_f2.8_(AvE)02.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+kulowa_zespol: Glenn McKechnie (Graibeard); CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:BallScrews-with-detail-insets.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+pg_przyklady: 1-1111; Public domain; https://commons.wikimedia.org/wiki/File:Presse-etoupe.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+rury_para: Scs; Public domain; https://commons.wikimedia.org/wiki/File:Malefemalepipe.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+foto_c_cs: Hustvedt; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:C_mount_lens_Pentax_12mm_f1.2.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+fujifilm_x: Tomás Freres (IToms); CC BY 4.0; https://commons.wikimedia.org/wiki/File:Fujifilm_X-Mount.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+mft: Takeaway; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Panasonic_14mm_mount.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+canon_rf: Avalyn0x45; CC0 1.0; https://commons.wikimedia.org/wiki/File:Canon_RF-S18-45mm_F4.5-6.3_IS_STM_Lens.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+foto_canon_fd: Hiyotada; CC0 1.0; https://commons.wikimedia.org/wiki/File:Canon_FD_mount.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+foto_contax_yashica: Mliu92; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Contax-Yashica_mount%2C_lens.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+foto_minolta_sr_md: Mliu92; CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Minolta_W.ROKKOR-PI_21mm_f4.5_(3).jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+foto_olympus_om: Pixelbart; Public domain; https://commons.wikimedia.org/wiki/File:Olympus_OM2_OTF.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+foto_leica_m_bagnet: Rama; CC BY-SA 2.0 FR; https://commons.wikimedia.org/wiki/File:Leica_M.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+czujnik_indukcyjny: Ekbsensor; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:Inductive_proximity_sensor.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+motor_sonda_lambda: Martin Olsson (Mnemo); CC BY-SA 3.0; https://commons.wikimedia.org/wiki/File:Lambda_sond_till_volvo240_etc.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+rf_sma_tnc_n: Shabaz1000; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:RF_Connectors_Assortment.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+rf_sma: DJH16W; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:SMAconnectors_andRPSMAconnectors.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.
+rf_tnc: Ludo37; CC BY-SA 4.0; https://commons.wikimedia.org/wiki/File:TNC_connector.jpg; Zmniejszenie i dodanie marginesu; zachowano proporcje.

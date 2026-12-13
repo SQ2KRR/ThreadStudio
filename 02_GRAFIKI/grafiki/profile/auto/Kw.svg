@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<rect width="300" height="300" rx="14" fill="#202832"/>
+<clipPath id="k"><rect x="30" y="60" width="240" height="160"/></clipPath>
+<g clip-path="url(#k)">
+<polygon points="-70.00,138.00 -70.00,98.00 -30.00,98.00 -30.00,138.00 10.00,138.00 10.00,98.00 50.00,98.00 50.00,138.00 90.00,138.00 90.00,98.00 130.00,98.00 130.00,138.00 170.00,138.00 170.00,98.00 210.00,98.00 210.00,138.00 250.00,138.00 250.00,98.00 290.00,98.00 290.00,138.00 290.00,42.00 -70.00,42.00" fill="#5B6B7B"/>
+<polygon points="-70.00,98.00 -70.00,138.00 -30.00,138.00 -30.00,98.00 10.00,98.00 10.00,138.00 50.00,138.00 50.00,98.00 90.00,98.00 90.00,138.00 130.00,138.00 130.00,98.00 170.00,98.00 170.00,138.00 210.00,138.00 210.00,98.00 250.00,98.00 250.00,138.00 290.00,138.00 290.00,98.00 290.00,210.00 -70.00,210.00" fill="#D69B6A"/>
+</g>
+<text x="20" y="34" fill="#D69B6A" font-family="sans-serif" font-size="17" font-weight="bold">Prostokątny</text>
+<text x="20" y="248" fill="#F2F6FB" font-family="sans-serif" font-size="14">Kw20x4</text>
+<text x="20" y="268" fill="#F2F6FB" font-family="sans-serif" font-size="13">P 4.000 mm · 0° · Brak normy</text>
+<text x="20" y="287" fill="#9FB0C0" font-family="sans-serif" font-size="12">eksperymentalny</text>
+</svg>

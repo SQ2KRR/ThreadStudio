@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<rect width="300" height="300" rx="14" fill="#202832"/>
+<clipPath id="k"><rect x="30" y="60" width="240" height="160"/></clipPath>
+<g clip-path="url(#k)">
+<polygon points="-75.17,138.00 -64.83,98.00 -35.17,98.00 -24.83,138.00 4.83,138.00 15.17,98.00 44.83,98.00 55.17,138.00 84.83,138.00 95.17,98.00 124.83,98.00 135.17,138.00 164.83,138.00 175.17,98.00 204.83,98.00 215.17,138.00 244.83,138.00 255.17,98.00 284.83,98.00 295.17,138.00 295.17,42.00 -75.17,42.00" fill="#5B6B7B"/>
+<polygon points="-75.17,98.00 -64.83,138.00 -35.17,138.00 -24.83,98.00 4.83,98.00 15.17,138.00 44.83,138.00 55.17,98.00 84.83,98.00 95.17,138.00 124.83,138.00 135.17,98.00 164.83,98.00 175.17,138.00 204.83,138.00 215.17,98.00 244.83,98.00 255.17,138.00 284.83,138.00 295.17,98.00 295.17,210.00 -75.17,210.00" fill="#D69B6A"/>
+</g>
+<text x="20" y="34" fill="#D69B6A" font-family="sans-serif" font-size="17" font-weight="bold">ACME — trapezowy calowy</text>
+<text x="20" y="248" fill="#F2F6FB" font-family="sans-serif" font-size="14">ACME-1-5</text>
+<text x="20" y="268" fill="#F2F6FB" font-family="sans-serif" font-size="13">P 5.080 mm · 29° · ASME B1.5</text>
+<text x="20" y="287" fill="#9FB0C0" font-family="sans-serif" font-size="12">wzory z normy</text>
+</svg>
