@@ -1,0 +1,23 @@
+THREAD STUDIO — Precision 01
+Publikacja 0.5.2-dev-katalog1 bez programu Git
+
+1. Rozpakuj to archiwum.
+2. Otwórz https://github.com/SQ2KRR/ThreadStudio
+   W pustym repozytorium kliknij „uploading an existing file”.
+   W niepustym: Add file > Upload files.
+3. Otwórz folder 01_KOD w Eksploratorze Windows. Zaznacz całą jego
+   zawartość (Ctrl+A) i przeciągnij na pole przesyłania w przeglądarce.
+   NIE przeciągaj samego folderu 01_KOD.
+   Wpisz opis: Publikacja Thread Studio 0.5.2-dev-katalog1 — kod
+   Zatwierdź Commit changes na main.
+4. Wróć do https://github.com/SQ2KRR/ThreadStudio
+   Add file > Upload files. Otwórz folder 02_GRAFIKI i przeciągnij
+   znajdujący się w nim folder grafiki (nie folder 02_GRAFIKI).
+   Wpisz opis: Dodaj ilustracje i atrybucje Thread Studio
+   Zatwierdź Commit changes na main.
+5. W głównym katalogu repozytorium powinny znajdować się Init.py,
+   InitGui.py, README.md, moduły Python oraz foldery grafiki, ikony, testy.
+   Nie przesyłaj pliku START_TUTAJ.txt ani samego ZIP.
+
+Kod i zasoby pozostawiono bez zmian. Licencje zdjęć zapisano w atrybucjach;
+nie dodano licencji kodu. To wydanie rozwojowe, nie odbiór normowy.

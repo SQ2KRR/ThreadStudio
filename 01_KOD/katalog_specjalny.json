@@ -1,0 +1,1017 @@
+{
+  "wersja_schematu": 1,
+  "wersja_danych": "0.1.0-referencyjna",
+  "status": "Nie podłączono do silnika. Dane nominalne nie oznaczają pełnej normy ani odbioru modelu.",
+  "zrodla": {
+    "photo": "https://www.gewinde-normen.de/en/camera-mount.html",
+    "mount": "https://www.graphics.cornell.edu/~westin/misc/mounts-by-register.html",
+    "industrial": "https://www.edmundoptics.eu/knowledge-center/application-notes/imaging/lens-mounts/",
+    "tripod": "https://www.iso.org/standard/55918.html",
+    "astro": "https://www.baader-planetarium.com/en/adapter-2inch-scta-to-t-2a-with-2inch-filter-thread.html",
+    "micro": "https://www.asiimaging.com/products/modular-infinity-microscope-mim/modular-infinity-microscope-mim/objective-components/",
+    "pg": "https://sabcable.com/cord-grips/reducers/metal-reducers-pg-to-metric",
+    "nikon": "https://www.nikon.com/company/news/2018/0823_nikkor-z_01/",
+    "canon": "https://files.canon-europe.com/files/webcontent/rf-lens-world/features/technology/index.html?pop=pop05",
+    "gas": "https://www.iso.org/standard/69937.html",
+    "gaslist": "https://www.iso.org/standard/90605.html?browse=tc",
+    "hyd": "https://hydrad.pl/en/guides/how-to-identify-hydraulic-threads/"
+  },
+  "grupy": [
+    {
+      "id": "foto",
+      "nazwy": {
+        "pl": "Fotografia",
+        "en": "Photography"
+      },
+      "podgrupy_pl": [
+        "Obiektywy",
+        "Filtry",
+        "Pierścienie",
+        "Bagnety"
+      ]
+    },
+    {
+      "id": "statyw",
+      "nazwy": {
+        "pl": "Statywy",
+        "en": "Tripod mounts"
+      },
+      "podgrupy_pl": [
+        "Śruby",
+        "Gniazda",
+        "Redukcje"
+      ]
+    },
+    {
+      "id": "optyka",
+      "nazwy": {
+        "pl": "Optyka i astronomia",
+        "en": "Optics and astronomy"
+      },
+      "podgrupy_pl": [
+        "Okulary teleskopowe",
+        "Filtry",
+        "Tubusy",
+        "Okulary korekcyjne"
+      ]
+    },
+    {
+      "id": "mikro",
+      "nazwy": {
+        "pl": "Mikroskopia",
+        "en": "Microscopy"
+      },
+      "podgrupy_pl": [
+        "Obiektywy",
+        "Tubusy",
+        "Pierścienie"
+      ]
+    },
+    {
+      "id": "elektro",
+      "nazwy": {
+        "pl": "Elektrotechnika",
+        "en": "Electrical installation"
+      },
+      "podgrupy_pl": [
+        "PG",
+        "Metryczne",
+        "Redukcje",
+        "Zaślepki"
+      ]
+    },
+    {
+      "id": "hydraulika",
+      "nazwy": {
+        "pl": "Hydraulika siłowa",
+        "en": "Hydraulics"
+      },
+      "podgrupy_pl": [
+        "BSP",
+        "JIC",
+        "ORFS",
+        "ORB",
+        "DIN 24°",
+        "JIS"
+      ]
+    },
+    {
+      "id": "pneumatyka",
+      "nazwy": {
+        "pl": "Pneumatyka",
+        "en": "Pneumatics"
+      },
+      "podgrupy_pl": [
+        "G",
+        "R",
+        "NPT",
+        "M",
+        "Złącza"
+      ]
+    },
+    {
+      "id": "rury",
+      "nazwy": {
+        "pl": "Instalacje rurowe",
+        "en": "Pipe connections"
+      },
+      "podgrupy_pl": [
+        "BSPP",
+        "BSPT",
+        "NPT",
+        "NPS"
+      ]
+    },
+    {
+      "id": "gazy",
+      "nazwy": {
+        "pl": "Gazy techniczne",
+        "en": "Industrial gases"
+      },
+      "podgrupy_pl": [
+        "LPG",
+        "Tlen",
+        "Azot",
+        "CO₂",
+        "Argon",
+        "Hel",
+        "Wodór",
+        "Acetylen",
+        "Powietrze"
+      ]
+    },
+    {
+      "id": "auto",
+      "nazwy": {
+        "pl": "Motoryzacja",
+        "en": "Automotive"
+      },
+      "podgrupy_pl": [
+        "Świece",
+        "Czujniki",
+        "Korki",
+        "Filtry",
+        "Koła"
+      ]
+    },
+    {
+      "id": "rowery",
+      "nazwy": {
+        "pl": "Rowery",
+        "en": "Bicycles"
+      },
+      "podgrupy_pl": [
+        "Pedały",
+        "Suporty",
+        "Wolnobiegi",
+        "Osie"
+      ]
+    },
+    {
+      "id": "napedy",
+      "nazwy": {
+        "pl": "Mechanizmy",
+        "en": "Power transmission"
+      },
+      "podgrupy_pl": [
+        "Tr",
+        "ACME",
+        "Wielozaczepowe"
+      ]
+    },
+    {
+      "id": "inne",
+      "nazwy": {
+        "pl": "Pozostałe specjalne",
+        "en": "Other special applications"
+      },
+      "podgrupy_pl": [
+        "Złącza elektryczne",
+        "Gwinty obudów",
+        "Instrumenty pomiarowe",
+        "Opakowania"
+      ]
+    }
+  ],
+  "wpisy": [
+    {
+      "id": "foto.m42",
+      "grupa": "foto",
+      "nazwa": "M42 × 1",
+      "typ": "gwint",
+      "srednica_mm": 42,
+      "podzialka": 1,
+      "rodzaj_podzialki": "mm",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "dane_nominalne_do_odbioru",
+      "zrodla": [
+        "mount",
+        "photo"
+      ],
+      "odleglosc_rejestrowa_mm": 45.46,
+      "aliasy": [
+        "Praktica",
+        "Pentax",
+        "Zenit"
+      ]
+    },
+    {
+      "id": "foto.t2",
+      "grupa": "foto",
+      "nazwa": "T2 / M42 × 0,75",
+      "typ": "gwint",
+      "srednica_mm": 42,
+      "podzialka": 0.75,
+      "rodzaj_podzialki": "mm",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "dane_nominalne_do_odbioru",
+      "zrodla": [
+        "mount",
+        "photo"
+      ],
+      "odleglosc_rejestrowa_mm": 55,
+      "aliasy": [
+        "T-mount",
+        "Tamron",
+        "T-2"
+      ]
+    },
+    {
+      "id": "foto.ltm",
+      "grupa": "foto",
+      "nazwa": "Leica LTM / M39 × 26 TPI",
+      "typ": "gwint",
+      "srednica_mm": 39,
+      "podzialka": 26,
+      "rodzaj_podzialki": "tpi",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "dane_nominalne_do_odbioru",
+      "zrodla": [
+        "mount",
+        "photo"
+      ],
+      "odleglosc_rejestrowa_mm": 28.8,
+      "profil": "Whitworth_do_weryfikacji",
+      "uwaga": "Nie utożsamiać z M39×1 ani bagnetem L."
+    },
+    {
+      "id": "foto.c",
+      "grupa": "foto",
+      "nazwa": "C-mount / 1″-32",
+      "typ": "gwint",
+      "srednica_mm": 25.4,
+      "podzialka": 32,
+      "rodzaj_podzialki": "tpi",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "dane_nominalne_do_odbioru",
+      "zrodla": [
+        "photo",
+        "industrial"
+      ],
+      "odleglosc_rejestrowa_mm": 17.526
+    },
+    {
+      "id": "foto.cs",
+      "grupa": "foto",
+      "nazwa": "CS-mount / 1″-32",
+      "typ": "gwint",
+      "srednica_mm": 25.4,
+      "podzialka": 32,
+      "rodzaj_podzialki": "tpi",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "dane_nominalne_do_odbioru",
+      "zrodla": [
+        "photo",
+        "industrial"
+      ],
+      "odleglosc_rejestrowa_mm": 12.5,
+      "uwaga": "Źródła różnią się 12,5 / 12,526 mm; przed odbiorem sprawdzić specyfikację systemu."
+    },
+    {
+      "id": "foto.tfl",
+      "grupa": "foto",
+      "nazwa": "TFL / M35 × 0,75",
+      "typ": "gwint",
+      "srednica_mm": 35,
+      "podzialka": 0.75,
+      "rodzaj_podzialki": "mm",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "dane_nominalne_do_odbioru",
+      "zrodla": [
+        "industrial"
+      ],
+      "odleglosc_rejestrowa_mm": 17.526
+    },
+    {
+      "id": "foto.tfl2",
+      "grupa": "foto",
+      "nazwa": "TFL-II / M48 × 0,75",
+      "typ": "gwint",
+      "srednica_mm": 48,
+      "podzialka": 0.75,
+      "rodzaj_podzialki": "mm",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "dane_nominalne_do_odbioru",
+      "zrodla": [
+        "industrial"
+      ],
+      "odleglosc_rejestrowa_mm": 17.526
+    },
+    {
+      "id": "statyw.1_4",
+      "grupa": "statyw",
+      "nazwa": "1/4″-20 UNC",
+      "typ": "gwint",
+      "srednica_mm": 6.35,
+      "podzialka": 20,
+      "rodzaj_podzialki": "tpi",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "dane_nominalne_do_odbioru",
+      "zrodla": [
+        "tripod",
+        "photo"
+      ]
+    },
+    {
+      "id": "statyw.3_8",
+      "grupa": "statyw",
+      "nazwa": "3/8″-16 UNC",
+      "typ": "gwint",
+      "srednica_mm": 9.525,
+      "podzialka": 16,
+      "rodzaj_podzialki": "tpi",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "dane_nominalne_do_odbioru",
+      "zrodla": [
+        "tripod",
+        "photo"
+      ]
+    },
+    {
+      "id": "mikro.m25",
+      "grupa": "mikro",
+      "nazwa": "Nikon M25 × 0,75",
+      "typ": "gwint",
+      "srednica_mm": 25,
+      "podzialka": 0.75,
+      "rodzaj_podzialki": "mm",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "dane_nominalne_do_odbioru",
+      "zrodla": [
+        "micro"
+      ]
+    },
+    {
+      "id": "optyka.m48",
+      "grupa": "optyka",
+      "nazwa": "Filtr 2″ / M48 × 0,75",
+      "typ": "gwint",
+      "srednica_mm": 48,
+      "podzialka": 0.75,
+      "rodzaj_podzialki": "mm",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "status": "do_potwierdzenia_podzialki_dla_filtra",
+      "zrodla": [
+        "industrial",
+        "astro"
+      ]
+    },
+    {
+      "id": "foto.bagnet.0",
+      "grupa": "foto",
+      "nazwa": "Canon EF",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.1",
+      "grupa": "foto",
+      "nazwa": "Canon EF-S",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.2",
+      "grupa": "foto",
+      "nazwa": "Canon RF",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "canon"
+      ],
+      "odleglosc_rejestrowa_mm": 20,
+      "srednica_przeswitu_mm": 54
+    },
+    {
+      "id": "foto.bagnet.3",
+      "grupa": "foto",
+      "nazwa": "Canon FD",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.4",
+      "grupa": "foto",
+      "nazwa": "Nikon F",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.5",
+      "grupa": "foto",
+      "nazwa": "Nikon Z",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "nikon"
+      ],
+      "odleglosc_rejestrowa_mm": 16,
+      "srednica_przeswitu_mm": 55
+    },
+    {
+      "id": "foto.bagnet.6",
+      "grupa": "foto",
+      "nazwa": "Sony E / FE",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.7",
+      "grupa": "foto",
+      "nazwa": "Sony A",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.8",
+      "grupa": "foto",
+      "nazwa": "Pentax K",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.9",
+      "grupa": "foto",
+      "nazwa": "Fujifilm X",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.10",
+      "grupa": "foto",
+      "nazwa": "Fujifilm G",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.11",
+      "grupa": "foto",
+      "nazwa": "Micro Four Thirds",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.12",
+      "grupa": "foto",
+      "nazwa": "Leica M",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.13",
+      "grupa": "foto",
+      "nazwa": "L-Mount",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.14",
+      "grupa": "foto",
+      "nazwa": "Olympus OM",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.15",
+      "grupa": "foto",
+      "nazwa": "Minolta SR",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.16",
+      "grupa": "foto",
+      "nazwa": "Contax/Yashica",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.17",
+      "grupa": "foto",
+      "nazwa": "Mamiya",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "foto.bagnet.18",
+      "grupa": "foto",
+      "nazwa": "Hasselblad",
+      "typ": "bagnet",
+      "strony": [
+        "korpus",
+        "obiektyw"
+      ],
+      "status": "planowany_brak_pelnej_geometrii",
+      "zrodla": [
+        "mount"
+      ]
+    },
+    {
+      "id": "elektro.0",
+      "grupa": "elektro",
+      "nazwa": "PG",
+      "typ": "rodzina",
+      "status": "do_uzupelnienia_katalogu",
+      "zrodla": [
+        "pg"
+      ]
+    },
+    {
+      "id": "elektro.1",
+      "grupa": "elektro",
+      "nazwa": "M12–M63 × 1,5",
+      "typ": "rodzina",
+      "status": "do_uzupelnienia_katalogu",
+      "zrodla": [
+        "pg"
+      ]
+    },
+    {
+      "id": "elektro.2",
+      "grupa": "elektro",
+      "nazwa": "Redukcje PG–M",
+      "typ": "rodzina",
+      "status": "do_uzupelnienia_katalogu",
+      "zrodla": [
+        "pg"
+      ]
+    },
+    {
+      "id": "elektro.3",
+      "grupa": "elektro",
+      "nazwa": "Redukcje M–M",
+      "typ": "rodzina",
+      "status": "do_uzupelnienia_katalogu",
+      "zrodla": [
+        "pg"
+      ]
+    },
+    {
+      "id": "hydraulika.0",
+      "grupa": "hydraulika",
+      "nazwa": "BSPP / G",
+      "typ": "system_przylacza",
+      "status": "referencyjny_do_weryfikacji",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "zrodla": [
+        "hyd"
+      ],
+      "uzycie": "model_odniesienia_nie_certyfikowany_element_cisnieniowy"
+    },
+    {
+      "id": "hydraulika.1",
+      "grupa": "hydraulika",
+      "nazwa": "BSPT / R/Rc/Rp",
+      "typ": "system_przylacza",
+      "status": "referencyjny_do_weryfikacji",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "zrodla": [
+        "hyd"
+      ],
+      "uzycie": "model_odniesienia_nie_certyfikowany_element_cisnieniowy"
+    },
+    {
+      "id": "hydraulika.2",
+      "grupa": "hydraulika",
+      "nazwa": "JIC 37°",
+      "typ": "system_przylacza",
+      "status": "referencyjny_do_weryfikacji",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "zrodla": [
+        "hyd"
+      ],
+      "uzycie": "model_odniesienia_nie_certyfikowany_element_cisnieniowy"
+    },
+    {
+      "id": "hydraulika.3",
+      "grupa": "hydraulika",
+      "nazwa": "ORFS",
+      "typ": "system_przylacza",
+      "status": "referencyjny_do_weryfikacji",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "zrodla": [
+        "hyd"
+      ],
+      "uzycie": "model_odniesienia_nie_certyfikowany_element_cisnieniowy"
+    },
+    {
+      "id": "hydraulika.4",
+      "grupa": "hydraulika",
+      "nazwa": "SAE ORB",
+      "typ": "system_przylacza",
+      "status": "referencyjny_do_weryfikacji",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "zrodla": [
+        "hyd"
+      ],
+      "uzycie": "model_odniesienia_nie_certyfikowany_element_cisnieniowy"
+    },
+    {
+      "id": "hydraulika.5",
+      "grupa": "hydraulika",
+      "nazwa": "DIN 24° L/S",
+      "typ": "system_przylacza",
+      "status": "referencyjny_do_weryfikacji",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "zrodla": [
+        "hyd"
+      ],
+      "uzycie": "model_odniesienia_nie_certyfikowany_element_cisnieniowy"
+    },
+    {
+      "id": "hydraulika.6",
+      "grupa": "hydraulika",
+      "nazwa": "JIS",
+      "typ": "system_przylacza",
+      "status": "referencyjny_do_weryfikacji",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "zrodla": [
+        "hyd"
+      ],
+      "uzycie": "model_odniesienia_nie_certyfikowany_element_cisnieniowy"
+    },
+    {
+      "id": "hydraulika.7",
+      "grupa": "hydraulika",
+      "nazwa": "NPT",
+      "typ": "system_przylacza",
+      "status": "referencyjny_do_weryfikacji",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "zrodla": [
+        "hyd"
+      ],
+      "uzycie": "model_odniesienia_nie_certyfikowany_element_cisnieniowy"
+    },
+    {
+      "id": "hydraulika.8",
+      "grupa": "hydraulika",
+      "nazwa": "NPS",
+      "typ": "system_przylacza",
+      "status": "referencyjny_do_weryfikacji",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "zrodla": [
+        "hyd"
+      ],
+      "uzycie": "model_odniesienia_nie_certyfikowany_element_cisnieniowy"
+    },
+    {
+      "id": "hydraulika.9",
+      "grupa": "hydraulika",
+      "nazwa": "ISO 6149",
+      "typ": "system_przylacza",
+      "status": "referencyjny_do_weryfikacji",
+      "strony": [
+        "wewnetrzna",
+        "zewnetrzna"
+      ],
+      "zrodla": [
+        "hyd"
+      ],
+      "uzycie": "model_odniesienia_nie_certyfikowany_element_cisnieniowy"
+    },
+    {
+      "id": "gazy.0",
+      "grupa": "gazy",
+      "nazwa": "Propan-butan",
+      "typ": "kategoria_przylacza",
+      "status": "referencyjny_wymaga_kraju_normy_i_wariantu",
+      "strony": [
+        "zawor",
+        "przylacze"
+      ],
+      "zrodla": [
+        "gas",
+        "gaslist"
+      ],
+      "uzycie": "identyfikacja_i_modele_bezcisnieniowe; bez automatycznych redukcji miedzy gazami"
+    },
+    {
+      "id": "gazy.1",
+      "grupa": "gazy",
+      "nazwa": "Tlen",
+      "typ": "kategoria_przylacza",
+      "status": "referencyjny_wymaga_kraju_normy_i_wariantu",
+      "strony": [
+        "zawor",
+        "przylacze"
+      ],
+      "zrodla": [
+        "gas",
+        "gaslist"
+      ],
+      "uzycie": "identyfikacja_i_modele_bezcisnieniowe; bez automatycznych redukcji miedzy gazami"
+    },
+    {
+      "id": "gazy.2",
+      "grupa": "gazy",
+      "nazwa": "Azot",
+      "typ": "kategoria_przylacza",
+      "status": "referencyjny_wymaga_kraju_normy_i_wariantu",
+      "strony": [
+        "zawor",
+        "przylacze"
+      ],
+      "zrodla": [
+        "gas",
+        "gaslist"
+      ],
+      "uzycie": "identyfikacja_i_modele_bezcisnieniowe; bez automatycznych redukcji miedzy gazami"
+    },
+    {
+      "id": "gazy.3",
+      "grupa": "gazy",
+      "nazwa": "Dwutlenek węgla",
+      "typ": "kategoria_przylacza",
+      "status": "referencyjny_wymaga_kraju_normy_i_wariantu",
+      "strony": [
+        "zawor",
+        "przylacze"
+      ],
+      "zrodla": [
+        "gas",
+        "gaslist"
+      ],
+      "uzycie": "identyfikacja_i_modele_bezcisnieniowe; bez automatycznych redukcji miedzy gazami"
+    },
+    {
+      "id": "gazy.4",
+      "grupa": "gazy",
+      "nazwa": "Argon",
+      "typ": "kategoria_przylacza",
+      "status": "referencyjny_wymaga_kraju_normy_i_wariantu",
+      "strony": [
+        "zawor",
+        "przylacze"
+      ],
+      "zrodla": [
+        "gas",
+        "gaslist"
+      ],
+      "uzycie": "identyfikacja_i_modele_bezcisnieniowe; bez automatycznych redukcji miedzy gazami"
+    },
+    {
+      "id": "gazy.5",
+      "grupa": "gazy",
+      "nazwa": "Hel",
+      "typ": "kategoria_przylacza",
+      "status": "referencyjny_wymaga_kraju_normy_i_wariantu",
+      "strony": [
+        "zawor",
+        "przylacze"
+      ],
+      "zrodla": [
+        "gas",
+        "gaslist"
+      ],
+      "uzycie": "identyfikacja_i_modele_bezcisnieniowe; bez automatycznych redukcji miedzy gazami"
+    },
+    {
+      "id": "gazy.6",
+      "grupa": "gazy",
+      "nazwa": "Wodór",
+      "typ": "kategoria_przylacza",
+      "status": "referencyjny_wymaga_kraju_normy_i_wariantu",
+      "strony": [
+        "zawor",
+        "przylacze"
+      ],
+      "zrodla": [
+        "gas",
+        "gaslist"
+      ],
+      "uzycie": "identyfikacja_i_modele_bezcisnieniowe; bez automatycznych redukcji miedzy gazami"
+    },
+    {
+      "id": "gazy.7",
+      "grupa": "gazy",
+      "nazwa": "Acetylen",
+      "typ": "kategoria_przylacza",
+      "status": "referencyjny_wymaga_kraju_normy_i_wariantu",
+      "strony": [
+        "zawor",
+        "przylacze"
+      ],
+      "zrodla": [
+        "gas",
+        "gaslist"
+      ],
+      "uzycie": "identyfikacja_i_modele_bezcisnieniowe; bez automatycznych redukcji miedzy gazami"
+    },
+    {
+      "id": "gazy.8",
+      "grupa": "gazy",
+      "nazwa": "Powietrze sprężone",
+      "typ": "kategoria_przylacza",
+      "status": "referencyjny_wymaga_kraju_normy_i_wariantu",
+      "strony": [
+        "zawor",
+        "przylacze"
+      ],
+      "zrodla": [
+        "gas",
+        "gaslist"
+      ],
+      "uzycie": "identyfikacja_i_modele_bezcisnieniowe; bez automatycznych redukcji miedzy gazami"
+    }
+  ]
+}

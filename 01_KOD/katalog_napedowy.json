@@ -1,0 +1,3604 @@
+{
+  "wersja_schematu": 1,
+  "wersja_danych": "0.1.1",
+  "uwaga": "Dane referencyjne, nie certyfikat. Brak danych to null. Dla śrub kulowych posuw nie określa podziałki ani bieżni. Od 0.5 rozmiary Tr, ACME, Rd i S generuje silnik zarysu uogólnionego (katalog_rodzin.json, formy ACME/RD/S); wartości Rd ze źródeł są rozbieżne o 0,1P — opis w katalog_rodzin.json.",
+  "zrodla": {
+    "iso2901": "https://www.iso.org/standard/68337.html",
+    "iso2902": "https://www.iso.org/standard/70093.html",
+    "iso2903": "https://www.iso.org/standard/68336.html",
+    "iso2904": "https://www.iso.org/standard/78729.html",
+    "tr": "https://www.bornemann-gewindetechnik.de/en/products/trapezoidal-threads/data/",
+    "wzory": "https://www.roymech.co.uk/Useful_Tables/Screws/Trapezoidal.html",
+    "acme": "https://www.roton.com/products/acme-lead-screws-nuts/engineering-data/",
+    "rd": "https://www.gewinde-normen.de/en/knuckle-thread-din-405.html",
+    "s": "https://www.gewinde-normen.de/en/buttress-coarse-thread.html",
+    "s_fine": "https://www.gewinde-normen.de/en/buttress-fine-thread.html",
+    "s45": "https://www.gewinde-normen.de/en/buttress-thread-45.html",
+    "iso3408": "https://www.iso.org/standard/75530.html",
+    "kuroda": "https://kurodaprecision.com/global/products/technical-information/bs/bs017.html",
+    "schneeberger": "https://www.schneeberger.com/en/in/products/ball-screws/",
+    "thk": "https://www.thk.com/eu/en/products/ball_screw/iso_3408_compliant/",
+    "tsk": "https://www.tsklmb.com/eng/product04_04_rbs_cad.html",
+    "krzywizna": "https://www.mdpi.com/2075-1702/11/2/261",
+    "rolki": "https://www.mdpi.com/2075-1702/10/5/317",
+    "iso2903_2": "https://www.iso.org/standard/86909.html"
+  },
+  "rodziny": [
+    {
+      "id": "tr",
+      "nazwy": {
+        "pl": "Tr — trapezowy metryczny",
+        "en": "Metric trapezoidal"
+      },
+      "norma": "ISO 2901–2904 / DIN 103",
+      "kat_zarysu_deg": 30,
+      "grafika": "grafiki/profile/tr.svg",
+      "zrodla": [
+        "iso2901",
+        "iso2902",
+        "iso2903",
+        "iso2904",
+        "tr",
+        "wzory",
+        "iso2903_2"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "acme",
+      "nazwy": {
+        "pl": "ACME",
+        "en": "Acme"
+      },
+      "norma": "ASME B1.5",
+      "kat_zarysu_deg": 29,
+      "grafika": "grafiki/profile/acme.svg",
+      "zrodla": [
+        "acme"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "stub_acme",
+      "nazwy": {
+        "pl": "Stub ACME",
+        "en": "Stub Acme"
+      },
+      "norma": "ASME B1.8",
+      "kat_zarysu_deg": 29,
+      "grafika": "grafiki/profile/stub_acme.svg",
+      "zrodla": [
+        "acme"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "rd",
+      "nazwy": {
+        "pl": "Rd — okrągły",
+        "en": "Knuckle"
+      },
+      "norma": "DIN 405",
+      "kat_zarysu_deg": 30,
+      "grafika": "grafiki/profile/rd.svg",
+      "zrodla": [
+        "rd"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "rd_inne",
+      "nazwy": {
+        "pl": "Okrągły — inne odmiany",
+        "en": "Other round threads"
+      },
+      "norma": "DIN 20400 / DIN 15403",
+      "kat_zarysu_deg": null,
+      "grafika": "grafiki/profile/rd_inne.svg",
+      "zrodla": [
+        "rd"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "s",
+      "nazwy": {
+        "pl": "S — piłowy",
+        "en": "Buttress"
+      },
+      "norma": "DIN 513 / DIN 514",
+      "kat_zarysu_deg": 33,
+      "grafika": "grafiki/profile/s.svg",
+      "zrodla": [
+        "s",
+        "s_fine"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "s45",
+      "nazwy": {
+        "pl": "Piłowy 45°",
+        "en": "45° buttress"
+      },
+      "norma": "DIN 2781",
+      "kat_zarysu_deg": null,
+      "grafika": "grafiki/profile/s45.svg",
+      "zrodla": [
+        "s45"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "prostokatny",
+      "nazwy": {
+        "pl": "Prostokątny",
+        "en": "Square"
+      },
+      "norma": "Własny",
+      "kat_zarysu_deg": null,
+      "grafika": "grafiki/profile/prostokatny.svg",
+      "zrodla": [],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "kulowy_luk",
+      "nazwy": {
+        "pl": "Bieżnia kulowa kołowa",
+        "en": "Circular ball raceway"
+      },
+      "norma": "ISO 3408 (seria)",
+      "kat_zarysu_deg": null,
+      "grafika": "grafiki/profile/kulowy_luk.svg",
+      "zrodla": [
+        "iso3408",
+        "schneeberger",
+        "krzywizna"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "kulowy_gotycki",
+      "nazwy": {
+        "pl": "Bieżnia kulowa gotycka",
+        "en": "Gothic arch ball raceway"
+      },
+      "norma": "ISO 3408 (seria)",
+      "kat_zarysu_deg": null,
+      "grafika": "grafiki/profile/kulowy_gotycki.svg",
+      "zrodla": [
+        "iso3408",
+        "kuroda",
+        "schneeberger",
+        "krzywizna",
+        "thk"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "rolkowy",
+      "nazwy": {
+        "pl": "Śruba rolkowa planetarna",
+        "en": "Planetary roller screw"
+      },
+      "norma": "Dane producenta",
+      "kat_zarysu_deg": null,
+      "grafika": "grafiki/profile/rolkowy.svg",
+      "zrodla": [
+        "rolki"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    },
+    {
+      "id": "wielozaczepowy",
+      "nazwy": {
+        "pl": "Wielozaczepowy",
+        "en": "Multi-start"
+      },
+      "norma": "Zależny od profilu",
+      "kat_zarysu_deg": null,
+      "grafika": "grafiki/profile/wielozaczepowy.svg",
+      "zrodla": [
+        "wzory"
+      ],
+      "status": "profil_do_implementacji_i_odbioru"
+    }
+  ],
+  "rozmiary": [
+    {
+      "id": "Tr8x1.5",
+      "rodzina": "tr",
+      "d_mm": 8,
+      "p_mm": 1.5,
+      "n": 1,
+      "L_mm": 1.5,
+      "d2_D2_mm": 7.25,
+      "D1_mm": 6.5,
+      "ac_mm": 0.15,
+      "d3_mm": 6.2,
+      "D4_mm": 8.3,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr9x1.5",
+      "rodzina": "tr",
+      "d_mm": 9,
+      "p_mm": 1.5,
+      "n": 1,
+      "L_mm": 1.5,
+      "d2_D2_mm": 8.25,
+      "D1_mm": 7.5,
+      "ac_mm": 0.15,
+      "d3_mm": 7.2,
+      "D4_mm": 9.3,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr9x2",
+      "rodzina": "tr",
+      "d_mm": 9,
+      "p_mm": 2,
+      "n": 1,
+      "L_mm": 2,
+      "d2_D2_mm": 8,
+      "D1_mm": 7,
+      "ac_mm": 0.25,
+      "d3_mm": 6.5,
+      "D4_mm": 9.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr10x1.5",
+      "rodzina": "tr",
+      "d_mm": 10,
+      "p_mm": 1.5,
+      "n": 1,
+      "L_mm": 1.5,
+      "d2_D2_mm": 9.25,
+      "D1_mm": 8.5,
+      "ac_mm": 0.15,
+      "d3_mm": 8.2,
+      "D4_mm": 10.3,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr10x2",
+      "rodzina": "tr",
+      "d_mm": 10,
+      "p_mm": 2,
+      "n": 1,
+      "L_mm": 2,
+      "d2_D2_mm": 9,
+      "D1_mm": 8,
+      "ac_mm": 0.25,
+      "d3_mm": 7.5,
+      "D4_mm": 10.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr11x2",
+      "rodzina": "tr",
+      "d_mm": 11,
+      "p_mm": 2,
+      "n": 1,
+      "L_mm": 2,
+      "d2_D2_mm": 10,
+      "D1_mm": 9,
+      "ac_mm": 0.25,
+      "d3_mm": 8.5,
+      "D4_mm": 11.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr11x3",
+      "rodzina": "tr",
+      "d_mm": 11,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 9.5,
+      "D1_mm": 8,
+      "ac_mm": 0.25,
+      "d3_mm": 7.5,
+      "D4_mm": 11.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr12x2",
+      "rodzina": "tr",
+      "d_mm": 12,
+      "p_mm": 2,
+      "n": 1,
+      "L_mm": 2,
+      "d2_D2_mm": 11,
+      "D1_mm": 10,
+      "ac_mm": 0.25,
+      "d3_mm": 9.5,
+      "D4_mm": 12.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr12x3",
+      "rodzina": "tr",
+      "d_mm": 12,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 10.5,
+      "D1_mm": 9,
+      "ac_mm": 0.25,
+      "d3_mm": 8.5,
+      "D4_mm": 12.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr14x2",
+      "rodzina": "tr",
+      "d_mm": 14,
+      "p_mm": 2,
+      "n": 1,
+      "L_mm": 2,
+      "d2_D2_mm": 13,
+      "D1_mm": 12,
+      "ac_mm": 0.25,
+      "d3_mm": 11.5,
+      "D4_mm": 14.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr14x3",
+      "rodzina": "tr",
+      "d_mm": 14,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 12.5,
+      "D1_mm": 11,
+      "ac_mm": 0.25,
+      "d3_mm": 10.5,
+      "D4_mm": 14.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr16x2",
+      "rodzina": "tr",
+      "d_mm": 16,
+      "p_mm": 2,
+      "n": 1,
+      "L_mm": 2,
+      "d2_D2_mm": 15,
+      "D1_mm": 14,
+      "ac_mm": 0.25,
+      "d3_mm": 13.5,
+      "D4_mm": 16.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr16x4",
+      "rodzina": "tr",
+      "d_mm": 16,
+      "p_mm": 4,
+      "n": 1,
+      "L_mm": 4,
+      "d2_D2_mm": 14,
+      "D1_mm": 12,
+      "ac_mm": 0.25,
+      "d3_mm": 11.5,
+      "D4_mm": 16.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr18x2",
+      "rodzina": "tr",
+      "d_mm": 18,
+      "p_mm": 2,
+      "n": 1,
+      "L_mm": 2,
+      "d2_D2_mm": 17,
+      "D1_mm": 16,
+      "ac_mm": 0.25,
+      "d3_mm": 15.5,
+      "D4_mm": 18.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr18x4",
+      "rodzina": "tr",
+      "d_mm": 18,
+      "p_mm": 4,
+      "n": 1,
+      "L_mm": 4,
+      "d2_D2_mm": 16,
+      "D1_mm": 14,
+      "ac_mm": 0.25,
+      "d3_mm": 13.5,
+      "D4_mm": 18.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr20x2",
+      "rodzina": "tr",
+      "d_mm": 20,
+      "p_mm": 2,
+      "n": 1,
+      "L_mm": 2,
+      "d2_D2_mm": 19,
+      "D1_mm": 18,
+      "ac_mm": 0.25,
+      "d3_mm": 17.5,
+      "D4_mm": 20.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr20x4",
+      "rodzina": "tr",
+      "d_mm": 20,
+      "p_mm": 4,
+      "n": 1,
+      "L_mm": 4,
+      "d2_D2_mm": 18,
+      "D1_mm": 16,
+      "ac_mm": 0.25,
+      "d3_mm": 15.5,
+      "D4_mm": 20.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr22x3",
+      "rodzina": "tr",
+      "d_mm": 22,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 20.5,
+      "D1_mm": 19,
+      "ac_mm": 0.25,
+      "d3_mm": 18.5,
+      "D4_mm": 22.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr22x5",
+      "rodzina": "tr",
+      "d_mm": 22,
+      "p_mm": 5,
+      "n": 1,
+      "L_mm": 5,
+      "d2_D2_mm": 19.5,
+      "D1_mm": 17,
+      "ac_mm": 0.25,
+      "d3_mm": 16.5,
+      "D4_mm": 22.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr22x8",
+      "rodzina": "tr",
+      "d_mm": 22,
+      "p_mm": 8,
+      "n": 1,
+      "L_mm": 8,
+      "d2_D2_mm": 18,
+      "D1_mm": 14,
+      "ac_mm": 0.5,
+      "d3_mm": 13,
+      "D4_mm": 23,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr24x3",
+      "rodzina": "tr",
+      "d_mm": 24,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 22.5,
+      "D1_mm": 21,
+      "ac_mm": 0.25,
+      "d3_mm": 20.5,
+      "D4_mm": 24.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr24x5",
+      "rodzina": "tr",
+      "d_mm": 24,
+      "p_mm": 5,
+      "n": 1,
+      "L_mm": 5,
+      "d2_D2_mm": 21.5,
+      "D1_mm": 19,
+      "ac_mm": 0.25,
+      "d3_mm": 18.5,
+      "D4_mm": 24.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr24x8",
+      "rodzina": "tr",
+      "d_mm": 24,
+      "p_mm": 8,
+      "n": 1,
+      "L_mm": 8,
+      "d2_D2_mm": 20,
+      "D1_mm": 16,
+      "ac_mm": 0.5,
+      "d3_mm": 15,
+      "D4_mm": 25,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr26x3",
+      "rodzina": "tr",
+      "d_mm": 26,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 24.5,
+      "D1_mm": 23,
+      "ac_mm": 0.25,
+      "d3_mm": 22.5,
+      "D4_mm": 26.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr26x5",
+      "rodzina": "tr",
+      "d_mm": 26,
+      "p_mm": 5,
+      "n": 1,
+      "L_mm": 5,
+      "d2_D2_mm": 23.5,
+      "D1_mm": 21,
+      "ac_mm": 0.25,
+      "d3_mm": 20.5,
+      "D4_mm": 26.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr26x8",
+      "rodzina": "tr",
+      "d_mm": 26,
+      "p_mm": 8,
+      "n": 1,
+      "L_mm": 8,
+      "d2_D2_mm": 22,
+      "D1_mm": 18,
+      "ac_mm": 0.5,
+      "d3_mm": 17,
+      "D4_mm": 27,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr28x3",
+      "rodzina": "tr",
+      "d_mm": 28,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 26.5,
+      "D1_mm": 25,
+      "ac_mm": 0.25,
+      "d3_mm": 24.5,
+      "D4_mm": 28.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr28x5",
+      "rodzina": "tr",
+      "d_mm": 28,
+      "p_mm": 5,
+      "n": 1,
+      "L_mm": 5,
+      "d2_D2_mm": 25.5,
+      "D1_mm": 23,
+      "ac_mm": 0.25,
+      "d3_mm": 22.5,
+      "D4_mm": 28.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr28x8",
+      "rodzina": "tr",
+      "d_mm": 28,
+      "p_mm": 8,
+      "n": 1,
+      "L_mm": 8,
+      "d2_D2_mm": 24,
+      "D1_mm": 20,
+      "ac_mm": 0.5,
+      "d3_mm": 19,
+      "D4_mm": 29,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr30x3",
+      "rodzina": "tr",
+      "d_mm": 30,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 28.5,
+      "D1_mm": 27,
+      "ac_mm": 0.25,
+      "d3_mm": 26.5,
+      "D4_mm": 30.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr30x6",
+      "rodzina": "tr",
+      "d_mm": 30,
+      "p_mm": 6,
+      "n": 1,
+      "L_mm": 6,
+      "d2_D2_mm": 27,
+      "D1_mm": 24,
+      "ac_mm": 0.5,
+      "d3_mm": 23,
+      "D4_mm": 31,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr30x10",
+      "rodzina": "tr",
+      "d_mm": 30,
+      "p_mm": 10,
+      "n": 1,
+      "L_mm": 10,
+      "d2_D2_mm": 25,
+      "D1_mm": 20,
+      "ac_mm": 0.5,
+      "d3_mm": 19,
+      "D4_mm": 31,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr32x3",
+      "rodzina": "tr",
+      "d_mm": 32,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 30.5,
+      "D1_mm": 29,
+      "ac_mm": 0.25,
+      "d3_mm": 28.5,
+      "D4_mm": 32.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr32x6",
+      "rodzina": "tr",
+      "d_mm": 32,
+      "p_mm": 6,
+      "n": 1,
+      "L_mm": 6,
+      "d2_D2_mm": 29,
+      "D1_mm": 26,
+      "ac_mm": 0.5,
+      "d3_mm": 25,
+      "D4_mm": 33,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr32x10",
+      "rodzina": "tr",
+      "d_mm": 32,
+      "p_mm": 10,
+      "n": 1,
+      "L_mm": 10,
+      "d2_D2_mm": 27,
+      "D1_mm": 22,
+      "ac_mm": 0.5,
+      "d3_mm": 21,
+      "D4_mm": 33,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr34x3",
+      "rodzina": "tr",
+      "d_mm": 34,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 32.5,
+      "D1_mm": 31,
+      "ac_mm": 0.25,
+      "d3_mm": 30.5,
+      "D4_mm": 34.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr34x6",
+      "rodzina": "tr",
+      "d_mm": 34,
+      "p_mm": 6,
+      "n": 1,
+      "L_mm": 6,
+      "d2_D2_mm": 31,
+      "D1_mm": 28,
+      "ac_mm": 0.5,
+      "d3_mm": 27,
+      "D4_mm": 35,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr34x10",
+      "rodzina": "tr",
+      "d_mm": 34,
+      "p_mm": 10,
+      "n": 1,
+      "L_mm": 10,
+      "d2_D2_mm": 29,
+      "D1_mm": 24,
+      "ac_mm": 0.5,
+      "d3_mm": 23,
+      "D4_mm": 35,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr36x3",
+      "rodzina": "tr",
+      "d_mm": 36,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 34.5,
+      "D1_mm": 33,
+      "ac_mm": 0.25,
+      "d3_mm": 32.5,
+      "D4_mm": 36.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr36x6",
+      "rodzina": "tr",
+      "d_mm": 36,
+      "p_mm": 6,
+      "n": 1,
+      "L_mm": 6,
+      "d2_D2_mm": 33,
+      "D1_mm": 30,
+      "ac_mm": 0.5,
+      "d3_mm": 29,
+      "D4_mm": 37,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr36x10",
+      "rodzina": "tr",
+      "d_mm": 36,
+      "p_mm": 10,
+      "n": 1,
+      "L_mm": 10,
+      "d2_D2_mm": 31,
+      "D1_mm": 26,
+      "ac_mm": 0.5,
+      "d3_mm": 25,
+      "D4_mm": 37,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr38x3",
+      "rodzina": "tr",
+      "d_mm": 38,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 36.5,
+      "D1_mm": 35,
+      "ac_mm": 0.25,
+      "d3_mm": 34.5,
+      "D4_mm": 38.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr38x7",
+      "rodzina": "tr",
+      "d_mm": 38,
+      "p_mm": 7,
+      "n": 1,
+      "L_mm": 7,
+      "d2_D2_mm": 34.5,
+      "D1_mm": 31,
+      "ac_mm": 0.5,
+      "d3_mm": 30,
+      "D4_mm": 39,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr38x10",
+      "rodzina": "tr",
+      "d_mm": 38,
+      "p_mm": 10,
+      "n": 1,
+      "L_mm": 10,
+      "d2_D2_mm": 33,
+      "D1_mm": 28,
+      "ac_mm": 0.5,
+      "d3_mm": 27,
+      "D4_mm": 39,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr40x3",
+      "rodzina": "tr",
+      "d_mm": 40,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 38.5,
+      "D1_mm": 37,
+      "ac_mm": 0.25,
+      "d3_mm": 36.5,
+      "D4_mm": 40.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr40x7",
+      "rodzina": "tr",
+      "d_mm": 40,
+      "p_mm": 7,
+      "n": 1,
+      "L_mm": 7,
+      "d2_D2_mm": 36.5,
+      "D1_mm": 33,
+      "ac_mm": 0.5,
+      "d3_mm": 32,
+      "D4_mm": 41,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr40x10",
+      "rodzina": "tr",
+      "d_mm": 40,
+      "p_mm": 10,
+      "n": 1,
+      "L_mm": 10,
+      "d2_D2_mm": 35,
+      "D1_mm": 30,
+      "ac_mm": 0.5,
+      "d3_mm": 29,
+      "D4_mm": 41,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr42x3",
+      "rodzina": "tr",
+      "d_mm": 42,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 40.5,
+      "D1_mm": 39,
+      "ac_mm": 0.25,
+      "d3_mm": 38.5,
+      "D4_mm": 42.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr42x7",
+      "rodzina": "tr",
+      "d_mm": 42,
+      "p_mm": 7,
+      "n": 1,
+      "L_mm": 7,
+      "d2_D2_mm": 38.5,
+      "D1_mm": 35,
+      "ac_mm": 0.5,
+      "d3_mm": 34,
+      "D4_mm": 43,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr42x10",
+      "rodzina": "tr",
+      "d_mm": 42,
+      "p_mm": 10,
+      "n": 1,
+      "L_mm": 10,
+      "d2_D2_mm": 37,
+      "D1_mm": 32,
+      "ac_mm": 0.5,
+      "d3_mm": 31,
+      "D4_mm": 43,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr44x3",
+      "rodzina": "tr",
+      "d_mm": 44,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 42.5,
+      "D1_mm": 41,
+      "ac_mm": 0.25,
+      "d3_mm": 40.5,
+      "D4_mm": 44.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr44x7",
+      "rodzina": "tr",
+      "d_mm": 44,
+      "p_mm": 7,
+      "n": 1,
+      "L_mm": 7,
+      "d2_D2_mm": 40.5,
+      "D1_mm": 37,
+      "ac_mm": 0.5,
+      "d3_mm": 36,
+      "D4_mm": 45,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr44x12",
+      "rodzina": "tr",
+      "d_mm": 44,
+      "p_mm": 12,
+      "n": 1,
+      "L_mm": 12,
+      "d2_D2_mm": 38,
+      "D1_mm": 32,
+      "ac_mm": 0.5,
+      "d3_mm": 31,
+      "D4_mm": 45,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr46x3",
+      "rodzina": "tr",
+      "d_mm": 46,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 44.5,
+      "D1_mm": 43,
+      "ac_mm": 0.25,
+      "d3_mm": 42.5,
+      "D4_mm": 46.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr46x8",
+      "rodzina": "tr",
+      "d_mm": 46,
+      "p_mm": 8,
+      "n": 1,
+      "L_mm": 8,
+      "d2_D2_mm": 42,
+      "D1_mm": 38,
+      "ac_mm": 0.5,
+      "d3_mm": 37,
+      "D4_mm": 47,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr46x12",
+      "rodzina": "tr",
+      "d_mm": 46,
+      "p_mm": 12,
+      "n": 1,
+      "L_mm": 12,
+      "d2_D2_mm": 40,
+      "D1_mm": 34,
+      "ac_mm": 0.5,
+      "d3_mm": 33,
+      "D4_mm": 47,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr48x3",
+      "rodzina": "tr",
+      "d_mm": 48,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 46.5,
+      "D1_mm": 45,
+      "ac_mm": 0.25,
+      "d3_mm": 44.5,
+      "D4_mm": 48.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr48x8",
+      "rodzina": "tr",
+      "d_mm": 48,
+      "p_mm": 8,
+      "n": 1,
+      "L_mm": 8,
+      "d2_D2_mm": 44,
+      "D1_mm": 40,
+      "ac_mm": 0.5,
+      "d3_mm": 39,
+      "D4_mm": 49,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr48x12",
+      "rodzina": "tr",
+      "d_mm": 48,
+      "p_mm": 12,
+      "n": 1,
+      "L_mm": 12,
+      "d2_D2_mm": 42,
+      "D1_mm": 36,
+      "ac_mm": 0.5,
+      "d3_mm": 35,
+      "D4_mm": 49,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr50x3",
+      "rodzina": "tr",
+      "d_mm": 50,
+      "p_mm": 3,
+      "n": 1,
+      "L_mm": 3,
+      "d2_D2_mm": 48.5,
+      "D1_mm": 47,
+      "ac_mm": 0.25,
+      "d3_mm": 46.5,
+      "D4_mm": 50.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr50x8",
+      "rodzina": "tr",
+      "d_mm": 50,
+      "p_mm": 8,
+      "n": 1,
+      "L_mm": 8,
+      "d2_D2_mm": 46,
+      "D1_mm": 42,
+      "ac_mm": 0.5,
+      "d3_mm": 41,
+      "D4_mm": 51,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr50x12",
+      "rodzina": "tr",
+      "d_mm": 50,
+      "p_mm": 12,
+      "n": 1,
+      "L_mm": 12,
+      "d2_D2_mm": 44,
+      "D1_mm": 38,
+      "ac_mm": 0.5,
+      "d3_mm": 37,
+      "D4_mm": 51,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr85x4",
+      "rodzina": "tr",
+      "d_mm": 85,
+      "p_mm": 4,
+      "n": 1,
+      "L_mm": 4,
+      "d2_D2_mm": 83,
+      "D1_mm": 81,
+      "ac_mm": 0.25,
+      "d3_mm": 80.5,
+      "D4_mm": 85.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr85x12",
+      "rodzina": "tr",
+      "d_mm": 85,
+      "p_mm": 12,
+      "n": 1,
+      "L_mm": 12,
+      "d2_D2_mm": 79,
+      "D1_mm": 73,
+      "ac_mm": 0.5,
+      "d3_mm": 72,
+      "D4_mm": 86,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr85x18",
+      "rodzina": "tr",
+      "d_mm": 85,
+      "p_mm": 18,
+      "n": 1,
+      "L_mm": 18,
+      "d2_D2_mm": 76,
+      "D1_mm": 67,
+      "ac_mm": 1,
+      "d3_mm": 65,
+      "D4_mm": 87,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr90x4",
+      "rodzina": "tr",
+      "d_mm": 90,
+      "p_mm": 4,
+      "n": 1,
+      "L_mm": 4,
+      "d2_D2_mm": 88,
+      "D1_mm": 86,
+      "ac_mm": 0.25,
+      "d3_mm": 85.5,
+      "D4_mm": 90.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr90x12",
+      "rodzina": "tr",
+      "d_mm": 90,
+      "p_mm": 12,
+      "n": 1,
+      "L_mm": 12,
+      "d2_D2_mm": 84,
+      "D1_mm": 78,
+      "ac_mm": 0.5,
+      "d3_mm": 77,
+      "D4_mm": 91,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr90x18",
+      "rodzina": "tr",
+      "d_mm": 90,
+      "p_mm": 18,
+      "n": 1,
+      "L_mm": 18,
+      "d2_D2_mm": 81,
+      "D1_mm": 72,
+      "ac_mm": 1,
+      "d3_mm": 70,
+      "D4_mm": 92,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr95x4",
+      "rodzina": "tr",
+      "d_mm": 95,
+      "p_mm": 4,
+      "n": 1,
+      "L_mm": 4,
+      "d2_D2_mm": 93,
+      "D1_mm": 91,
+      "ac_mm": 0.25,
+      "d3_mm": 90.5,
+      "D4_mm": 95.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr95x12",
+      "rodzina": "tr",
+      "d_mm": 95,
+      "p_mm": 12,
+      "n": 1,
+      "L_mm": 12,
+      "d2_D2_mm": 89,
+      "D1_mm": 83,
+      "ac_mm": 0.5,
+      "d3_mm": 82,
+      "D4_mm": 96,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr95x18",
+      "rodzina": "tr",
+      "d_mm": 95,
+      "p_mm": 18,
+      "n": 1,
+      "L_mm": 18,
+      "d2_D2_mm": 86,
+      "D1_mm": 77,
+      "ac_mm": 1,
+      "d3_mm": 75,
+      "D4_mm": 97,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr100x4",
+      "rodzina": "tr",
+      "d_mm": 100,
+      "p_mm": 4,
+      "n": 1,
+      "L_mm": 4,
+      "d2_D2_mm": 98,
+      "D1_mm": 96,
+      "ac_mm": 0.25,
+      "d3_mm": 95.5,
+      "D4_mm": 100.5,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr100x12",
+      "rodzina": "tr",
+      "d_mm": 100,
+      "p_mm": 12,
+      "n": 1,
+      "L_mm": 12,
+      "d2_D2_mm": 94,
+      "D1_mm": 88,
+      "ac_mm": 0.5,
+      "d3_mm": 87,
+      "D4_mm": 101,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr100x20",
+      "rodzina": "tr",
+      "d_mm": 100,
+      "p_mm": 20,
+      "n": 1,
+      "L_mm": 20,
+      "d2_D2_mm": 90,
+      "D1_mm": 80,
+      "ac_mm": 1,
+      "d3_mm": 78,
+      "D4_mm": 102,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr120x6",
+      "rodzina": "tr",
+      "d_mm": 120,
+      "p_mm": 6,
+      "n": 1,
+      "L_mm": 6,
+      "d2_D2_mm": 117,
+      "D1_mm": 114,
+      "ac_mm": 0.5,
+      "d3_mm": 113,
+      "D4_mm": 121,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr120x14",
+      "rodzina": "tr",
+      "d_mm": 120,
+      "p_mm": 14,
+      "n": 1,
+      "L_mm": 14,
+      "d2_D2_mm": 113,
+      "D1_mm": 106,
+      "ac_mm": null,
+      "d3_mm": null,
+      "D4_mm": null,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr120x22",
+      "rodzina": "tr",
+      "d_mm": 120,
+      "p_mm": 22,
+      "n": 1,
+      "L_mm": 22,
+      "d2_D2_mm": 109,
+      "D1_mm": 98,
+      "ac_mm": 1,
+      "d3_mm": 96,
+      "D4_mm": 122,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr150x6",
+      "rodzina": "tr",
+      "d_mm": 150,
+      "p_mm": 6,
+      "n": 1,
+      "L_mm": 6,
+      "d2_D2_mm": 147,
+      "D1_mm": 144,
+      "ac_mm": 0.5,
+      "d3_mm": 143,
+      "D4_mm": 151,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr150x16",
+      "rodzina": "tr",
+      "d_mm": 150,
+      "p_mm": 16,
+      "n": 1,
+      "L_mm": 16,
+      "d2_D2_mm": 142,
+      "D1_mm": 134,
+      "ac_mm": null,
+      "d3_mm": null,
+      "D4_mm": null,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr150x24",
+      "rodzina": "tr",
+      "d_mm": 150,
+      "p_mm": 24,
+      "n": 1,
+      "L_mm": 24,
+      "d2_D2_mm": 138,
+      "D1_mm": 126,
+      "ac_mm": 1,
+      "d3_mm": 124,
+      "D4_mm": 152,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr200x8",
+      "rodzina": "tr",
+      "d_mm": 200,
+      "p_mm": 8,
+      "n": 1,
+      "L_mm": 8,
+      "d2_D2_mm": 196,
+      "D1_mm": 192,
+      "ac_mm": 0.5,
+      "d3_mm": 191,
+      "D4_mm": 201,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr200x18",
+      "rodzina": "tr",
+      "d_mm": 200,
+      "p_mm": 18,
+      "n": 1,
+      "L_mm": 18,
+      "d2_D2_mm": 191,
+      "D1_mm": 182,
+      "ac_mm": 1,
+      "d3_mm": 180,
+      "D4_mm": 202,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "Tr200x32",
+      "rodzina": "tr",
+      "d_mm": 200,
+      "p_mm": 32,
+      "n": 1,
+      "L_mm": 32,
+      "d2_D2_mm": 184,
+      "D1_mm": 168,
+      "ac_mm": null,
+      "d3_mm": null,
+      "D4_mm": null,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "tr",
+        "wzory"
+      ]
+    },
+    {
+      "id": "ACME-0.875-6",
+      "rodzina": "acme",
+      "d_cal": 0.875,
+      "d_mm": 22.225,
+      "tpi": 6,
+      "p_mm": 4.233333,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-0.875-5",
+      "rodzina": "acme",
+      "d_cal": 0.875,
+      "d_mm": 22.225,
+      "tpi": 5,
+      "p_mm": 5.08,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1-10",
+      "rodzina": "acme",
+      "d_cal": 1,
+      "d_mm": 25.4,
+      "tpi": 10,
+      "p_mm": 2.54,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1-8",
+      "rodzina": "acme",
+      "d_cal": 1,
+      "d_mm": 25.4,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1-7",
+      "rodzina": "acme",
+      "d_cal": 1,
+      "d_mm": 25.4,
+      "tpi": 7,
+      "p_mm": 3.628571,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1-6",
+      "rodzina": "acme",
+      "d_cal": 1,
+      "d_mm": 25.4,
+      "tpi": 6,
+      "p_mm": 4.233333,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1-5",
+      "rodzina": "acme",
+      "d_cal": 1,
+      "d_mm": 25.4,
+      "tpi": 5,
+      "p_mm": 5.08,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1-4",
+      "rodzina": "acme",
+      "d_cal": 1,
+      "d_mm": 25.4,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1.125-5",
+      "rodzina": "acme",
+      "d_cal": 1.125,
+      "d_mm": 28.575,
+      "tpi": 5,
+      "p_mm": 5.08,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1.25-16",
+      "rodzina": "acme",
+      "d_cal": 1.25,
+      "d_mm": 31.75,
+      "tpi": 16,
+      "p_mm": 1.5875,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1.25-5",
+      "rodzina": "acme",
+      "d_cal": 1.25,
+      "d_mm": 31.75,
+      "tpi": 5,
+      "p_mm": 5.08,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1.25-4",
+      "rodzina": "acme",
+      "d_cal": 1.25,
+      "d_mm": 31.75,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1.375-4",
+      "rodzina": "acme",
+      "d_cal": 1.375,
+      "d_mm": 34.925,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1.5-10",
+      "rodzina": "acme",
+      "d_cal": 1.5,
+      "d_mm": 38.1,
+      "tpi": 10,
+      "p_mm": 2.54,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1.5-5",
+      "rodzina": "acme",
+      "d_cal": 1.5,
+      "d_mm": 38.1,
+      "tpi": 5,
+      "p_mm": 5.08,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1.5-4",
+      "rodzina": "acme",
+      "d_cal": 1.5,
+      "d_mm": 38.1,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "ACME-1.75-4",
+      "rodzina": "acme",
+      "d_cal": 1.75,
+      "d_mm": 44.45,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "nominalny_do_odbioru",
+      "zrodla": [
+        "acme"
+      ]
+    },
+    {
+      "id": "TSK-RBS-10-6",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 10,
+      "L_mm": 6,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-12-8",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 12,
+      "L_mm": 8,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-14-4",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 14,
+      "L_mm": 4,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-14-5",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 14,
+      "L_mm": 5,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-16-5",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 16,
+      "L_mm": 5,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-16-10",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 16,
+      "L_mm": 10,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-18-8",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 18,
+      "L_mm": 8,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-20-5",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 20,
+      "L_mm": 5,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-20-6",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 20,
+      "L_mm": 6,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-20-10",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 20,
+      "L_mm": 10,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-22-8",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 22,
+      "L_mm": 8,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-25-5",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 25,
+      "L_mm": 5,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-25-8",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 25,
+      "L_mm": 8,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-25-10",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 25,
+      "L_mm": 10,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-28-6",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 28,
+      "L_mm": 6,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-32-8",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 32,
+      "L_mm": 8,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-32-10",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 32,
+      "L_mm": 10,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-36-10",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 36,
+      "L_mm": 10,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-36-12",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 36,
+      "L_mm": 12,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-40-10",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 40,
+      "L_mm": 10,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-45-10",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 45,
+      "L_mm": 10,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-45-12",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 45,
+      "L_mm": 12,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-50-10",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 50,
+      "L_mm": 10,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "TSK-RBS-50-16",
+      "typ": "sruba_kulowa",
+      "producent": "TSK",
+      "d_mm": 50,
+      "L_mm": 16,
+      "p_mm": null,
+      "n": null,
+      "profil": null,
+      "srednica_kulki_mm": null,
+      "promien_biezni_mm": null,
+      "status": "wymiary_nominalne_bez_profilu",
+      "zrodla": [
+        "tsk"
+      ]
+    },
+    {
+      "id": "Rd8x1/10",
+      "rodzina": "rd",
+      "d_nominalne_mm": 8,
+      "tpi": 10,
+      "p_mm": 2.54,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd9x1/10",
+      "rodzina": "rd",
+      "d_nominalne_mm": 9,
+      "tpi": 10,
+      "p_mm": 2.54,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd10x1/10",
+      "rodzina": "rd",
+      "d_nominalne_mm": 10,
+      "tpi": 10,
+      "p_mm": 2.54,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd11x1/10",
+      "rodzina": "rd",
+      "d_nominalne_mm": 11,
+      "tpi": 10,
+      "p_mm": 2.54,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd12x1/10",
+      "rodzina": "rd",
+      "d_nominalne_mm": 12,
+      "tpi": 10,
+      "p_mm": 2.54,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd14x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 14,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd16x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 16,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd18x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 18,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd20x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 20,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd22x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 22,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd24x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 24,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd28x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 28,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd30x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 30,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd32x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 32,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd34x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 34,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd36x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 36,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd38x1/8",
+      "rodzina": "rd",
+      "d_nominalne_mm": 38,
+      "tpi": 8,
+      "p_mm": 3.175,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd40x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 40,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd42x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 42,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd44x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 44,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd46x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 46,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd48x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 48,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd50x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 50,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd52x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 52,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd55x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 55,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd58x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 58,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd60x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 60,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd62x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 62,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd65x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 65,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd68x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 68,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd70x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 70,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd72x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 72,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd75x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 75,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd78x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 78,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd80x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 80,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd82x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 82,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd85x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 85,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd88x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 88,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd90x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 90,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd92x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 92,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd95x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 95,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd98x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 98,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd100x1/6",
+      "rodzina": "rd",
+      "d_nominalne_mm": 100,
+      "tpi": 6,
+      "p_mm": 4.233333333333333,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd105x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 105,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd110x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 110,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd115x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 115,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd120x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 120,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd125x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 125,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd130x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 130,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd135x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 135,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd140x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 140,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd145x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 145,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd150x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 150,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd155x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 155,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd160x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 160,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd165x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 165,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd170x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 170,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd175x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 175,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd180x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 180,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd185x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 185,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd190x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 190,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd195x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 195,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "Rd200x1/4",
+      "rodzina": "rd",
+      "d_nominalne_mm": 200,
+      "tpi": 4,
+      "p_mm": 6.35,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "rd"
+      ]
+    },
+    {
+      "id": "S10x2",
+      "rodzina": "s",
+      "d_mm": 10,
+      "p_mm": 2,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S12x3",
+      "rodzina": "s",
+      "d_mm": 12,
+      "p_mm": 3,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S14x3",
+      "rodzina": "s",
+      "d_mm": 14,
+      "p_mm": 3,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S16x4",
+      "rodzina": "s",
+      "d_mm": 16,
+      "p_mm": 4,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S18x4",
+      "rodzina": "s",
+      "d_mm": 18,
+      "p_mm": 4,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S20x4",
+      "rodzina": "s",
+      "d_mm": 20,
+      "p_mm": 4,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S22x5",
+      "rodzina": "s",
+      "d_mm": 22,
+      "p_mm": 5,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S24x5",
+      "rodzina": "s",
+      "d_mm": 24,
+      "p_mm": 5,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S26x5",
+      "rodzina": "s",
+      "d_mm": 26,
+      "p_mm": 5,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S28x5",
+      "rodzina": "s",
+      "d_mm": 28,
+      "p_mm": 5,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S30x6",
+      "rodzina": "s",
+      "d_mm": 30,
+      "p_mm": 6,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S32x6",
+      "rodzina": "s",
+      "d_mm": 32,
+      "p_mm": 6,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S34x6",
+      "rodzina": "s",
+      "d_mm": 34,
+      "p_mm": 6,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S36x6",
+      "rodzina": "s",
+      "d_mm": 36,
+      "p_mm": 6,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S38x7",
+      "rodzina": "s",
+      "d_mm": 38,
+      "p_mm": 7,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S40x7",
+      "rodzina": "s",
+      "d_mm": 40,
+      "p_mm": 7,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S42x7",
+      "rodzina": "s",
+      "d_mm": 42,
+      "p_mm": 7,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S44x7",
+      "rodzina": "s",
+      "d_mm": 44,
+      "p_mm": 7,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S46x8",
+      "rodzina": "s",
+      "d_mm": 46,
+      "p_mm": 8,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S48x8",
+      "rodzina": "s",
+      "d_mm": 48,
+      "p_mm": 8,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S50x8",
+      "rodzina": "s",
+      "d_mm": 50,
+      "p_mm": 8,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S52x8",
+      "rodzina": "s",
+      "d_mm": 52,
+      "p_mm": 8,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S55x9",
+      "rodzina": "s",
+      "d_mm": 55,
+      "p_mm": 9,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S60x9",
+      "rodzina": "s",
+      "d_mm": 60,
+      "p_mm": 9,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S65x10",
+      "rodzina": "s",
+      "d_mm": 65,
+      "p_mm": 10,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S70x10",
+      "rodzina": "s",
+      "d_mm": 70,
+      "p_mm": 10,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S75x10",
+      "rodzina": "s",
+      "d_mm": 75,
+      "p_mm": 10,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S80x10",
+      "rodzina": "s",
+      "d_mm": 80,
+      "p_mm": 10,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S85x12",
+      "rodzina": "s",
+      "d_mm": 85,
+      "p_mm": 12,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S90x12",
+      "rodzina": "s",
+      "d_mm": 90,
+      "p_mm": 12,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S95x12",
+      "rodzina": "s",
+      "d_mm": 95,
+      "p_mm": 12,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S100x12",
+      "rodzina": "s",
+      "d_mm": 100,
+      "p_mm": 12,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S105x12",
+      "rodzina": "s",
+      "d_mm": 105,
+      "p_mm": 12,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S110x12",
+      "rodzina": "s",
+      "d_mm": 110,
+      "p_mm": 12,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S115x14",
+      "rodzina": "s",
+      "d_mm": 115,
+      "p_mm": 14,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S120x14",
+      "rodzina": "s",
+      "d_mm": 120,
+      "p_mm": 14,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S125x14",
+      "rodzina": "s",
+      "d_mm": 125,
+      "p_mm": 14,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S130x14",
+      "rodzina": "s",
+      "d_mm": 130,
+      "p_mm": 14,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S135x14",
+      "rodzina": "s",
+      "d_mm": 135,
+      "p_mm": 14,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S140x14",
+      "rodzina": "s",
+      "d_mm": 140,
+      "p_mm": 14,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S145x14",
+      "rodzina": "s",
+      "d_mm": 145,
+      "p_mm": 14,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S150x16",
+      "rodzina": "s",
+      "d_mm": 150,
+      "p_mm": 16,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S155x16",
+      "rodzina": "s",
+      "d_mm": 155,
+      "p_mm": 16,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S160x16",
+      "rodzina": "s",
+      "d_mm": 160,
+      "p_mm": 16,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S165x16",
+      "rodzina": "s",
+      "d_mm": 165,
+      "p_mm": 16,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S170x16",
+      "rodzina": "s",
+      "d_mm": 170,
+      "p_mm": 16,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S175x16",
+      "rodzina": "s",
+      "d_mm": 175,
+      "p_mm": 16,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S180x18",
+      "rodzina": "s",
+      "d_mm": 180,
+      "p_mm": 18,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S185x18",
+      "rodzina": "s",
+      "d_mm": 185,
+      "p_mm": 18,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S190x18",
+      "rodzina": "s",
+      "d_mm": 190,
+      "p_mm": 18,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S195x18",
+      "rodzina": "s",
+      "d_mm": 195,
+      "p_mm": 18,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S200x18",
+      "rodzina": "s",
+      "d_mm": 200,
+      "p_mm": 18,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S210x20",
+      "rodzina": "s",
+      "d_mm": 210,
+      "p_mm": 20,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S220x20",
+      "rodzina": "s",
+      "d_mm": 220,
+      "p_mm": 20,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S230x20",
+      "rodzina": "s",
+      "d_mm": 230,
+      "p_mm": 20,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S240x22",
+      "rodzina": "s",
+      "d_mm": 240,
+      "p_mm": 22,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S250x22",
+      "rodzina": "s",
+      "d_mm": 250,
+      "p_mm": 22,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S260x22",
+      "rodzina": "s",
+      "d_mm": 260,
+      "p_mm": 22,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S270x24",
+      "rodzina": "s",
+      "d_mm": 270,
+      "p_mm": 24,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S280x24",
+      "rodzina": "s",
+      "d_mm": 280,
+      "p_mm": 24,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S290x24",
+      "rodzina": "s",
+      "d_mm": 290,
+      "p_mm": 24,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    },
+    {
+      "id": "S300x24",
+      "rodzina": "s",
+      "d_mm": 300,
+      "p_mm": 24,
+      "status": "oznaczenie_nominalne_bez_pelnego_profilu",
+      "zrodla": [
+        "s"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2281 @@
+{
+ "wersja_schematu": 1,
+ "wersja_danych": "0.5.0",
+ "status_danych": {
+  "potwierdzone": "Wzory i tabela rozmiarów zgodne z co najmniej jednym źródłem normowym lub encyklopedycznym.",
+  "wyprowadzone": "Wzory zarysu z normy, tabela rozmiarów z katalogu; bez klas tolerancji.",
+  "zrodlo_wtorne": "Rozmiary z tabel producentów złączy; zarys normowy.",
+  "przyblizone": "Źródła niespójne albo zarys uproszczony; opis w polu uwaga.",
+  "eksperymentalne": "Brak normy; wartości zwyczajowe.",
+  "do_odbioru": "Wartość z pamięci autora, nie znaleziono jeszcze źródła."
+ },
+ "zasady": [
+  "Wymiary w calach zapisano jako d_cal i tpi; przeliczenie 25,4 mm/cal wykonuje dodatek.",
+  "Zarys zakotwiczony na średnicy podziałowej: rowek i ząb mają tam po P/2.",
+  "Kąty kat_lewy_deg i kat_prawy_deg to połowy kąta zarysu, mierzone od płaszczyzny prostopadłej do osi.",
+  "h_zew = (d − d2)/2, h3 = (d − d3)/2, H1 = (d − D1)/2, ac = (D4 − d)/2; wszystkie w ułamkach P.",
+  "Brak wartości oznacza null lub brak pola, nie zero."
+ ],
+ "zrodla": {
+  "uts_wiki": "https://en.wikipedia.org/wiki/Unified_Thread_Standard",
+  "bsw_wiki": "https://en.wikipedia.org/wiki/British_Standard_Whitworth",
+  "bsf_torq": "https://torqbolt.com/bs-84-bsf-british-standard-fine-thread-dimensions-specifications",
+  "bsf_tab": "https://www.scribd.com/document/320409661/10-1008-pdf",
+  "ba_wiki": "https://en.wikipedia.org/wiki/British_Association_screw_threads",
+  "jic_titan": "https://www.titanfittings.com/thread-charts/us-thread-chart",
+  "jic_hd": "https://www.hydraulicsdirect.com/Fitting-Thread-Chart-s/1934.htm",
+  "orfs_parker": "https://www.scribd.com/doc/218661945/Guida-Filettatute-Raccordi",
+  "din513_is": "https://law.resource.org/pub/in/bis/S01/is.4696.1.2004.pdf",
+  "din405_hug": "https://www.hug-technik.com/media/c8/b1/8f/1691997659/Rundgewinde DIN 405.pdf",
+  "acme": "https://www.roton.com/products/acme-lead-screws-nuts/engineering-data/"
+ },
+ "formy": {
+  "UN": {
+   "opis": "60°, zarys podstawowy ISO 68-1 / ASME B1.1",
+   "kat_lewy_deg": 30,
+   "kat_prawy_deg": 30,
+   "h_zew": 0.32476,
+   "h3": 0.613435,
+   "H1": 0.541266,
+   "ac": 0,
+   "r_dna_zew": 0.144338,
+   "status": "potwierdzone",
+   "uwaga": "Zarys podstawowy bez klas 1A–3B. Dno śruby R = H/6 jak w ISO 68-1 (UNR)."
+  },
+  "W": {
+   "opis": "55° Whitworth, BS 84",
+   "kat_lewy_deg": 27.5,
+   "kat_prawy_deg": 27.5,
+   "h_zew": 0.320164,
+   "h3": 0.640327,
+   "H1": 0.640327,
+   "ac": 0,
+   "r_dna_zew": 0.137329,
+   "r_wierzcholka_zew": 0.137329,
+   "r_dna_wew": 0.137329,
+   "r_wierzcholka_wew": 0.137329,
+   "status": "potwierdzone",
+   "uwaga": "Wierzchołek zaokrąglony do 0,49 P szerokości rowka; pozostaje płaszczyzna ok. 0,02 P."
+  },
+  "BA": {
+   "opis": "47,5° British Association, BS 93",
+   "kat_lewy_deg": 23.75,
+   "kat_prawy_deg": 23.75,
+   "h_zew": 0.3,
+   "h3": 0.6,
+   "H1": 0.6,
+   "ac": 0,
+   "r_dna_zew": 0.18083,
+   "r_wierzcholka_zew": 0.18083,
+   "r_dna_wew": 0.18083,
+   "r_wierzcholka_wew": 0.18083,
+   "status": "potwierdzone"
+  },
+  "ACME": {
+   "opis": "29° ACME ogólnego przeznaczenia, ASME B1.5",
+   "kat_lewy_deg": 14.5,
+   "kat_prawy_deg": 14.5,
+   "h_zew": 0.25,
+   "h3": 0.5,
+   "H1": 0.5,
+   "ac": 0,
+   "status": "wyprowadzone",
+   "uwaga": "Zarys podstawowy, płaskie 0,3707 P; luzy klas 2G–5G ustaw luzem promieniowym."
+  },
+  "STUB": {
+   "opis": "29° Stub ACME, ASME B1.8",
+   "kat_lewy_deg": 14.5,
+   "kat_prawy_deg": 14.5,
+   "h_zew": 0.15,
+   "h3": 0.3,
+   "H1": 0.3,
+   "ac": 0,
+   "status": "wyprowadzone",
+   "uwaga": "Zarys podstawowy, płaskie 0,4224 P; bez luzów klasy."
+  },
+  "S": {
+   "opis": "Piłowy 3°/30°, DIN 513",
+   "kat_lewy_deg": 3,
+   "kat_prawy_deg": 30,
+   "h_zew": 0.375,
+   "h3": 0.86777,
+   "H1": 0.75,
+   "ac": 0,
+   "r_dna_zew": 0.12427,
+   "status": "wyprowadzone",
+   "uwaga": "Wzory DIN 513-1 za IS 4696-1: H1 = 0,75P, h3 = 0,86777P, R = 0,12427P. Bok nośny 3° po stronie +Z modelu."
+  },
+  "RD": {
+   "opis": "Okrągły 30°, DIN 405",
+   "kat_lewy_deg": 15,
+   "kat_prawy_deg": 15,
+   "h_zew": 0.25,
+   "h3": 0.55,
+   "H1": 0.45,
+   "ac": 0.05,
+   "r_dna_zew": 0.23851,
+   "r_wierzcholka_zew": 0.25597,
+   "r_dna_wew": 0.23851,
+   "r_wierzcholka_wew": 0.22105,
+   "status": "przyblizone",
+   "uwaga": "Źródła rozbieżne: tabela HUG podaje Ø zewn. śruby d + 0,1P, rdzeń d − P; tu d nominalne = Ø zewn. śruby, rdzeń d − 1,1P."
+  },
+  "KW": {
+   "opis": "Prostokątny (kwadratowy) 0°",
+   "kat_lewy_deg": 0,
+   "kat_prawy_deg": 0,
+   "h_zew": 0.25,
+   "h3": 0.5,
+   "H1": 0.5,
+   "ac": 0,
+   "status": "eksperymentalne",
+   "uwaga": "Brak normy: głębokość i szerokość rowka 0,5 P, zwyczajowo w napędach."
+  }
+ },
+ "rodziny": [
+  {
+   "id": "UNC",
+   "nazwy": {
+    "pl": "UNC — calowy zwykły",
+    "en": "Unified coarse"
+   },
+   "norma": "ASME B1.1",
+   "forma": "UN",
+   "status": "potwierdzone",
+   "zrodla": [
+    "uts_wiki"
+   ],
+   "zastosowania_pl": "Śruby calowe, statywy foto 1/4″-20 i 3/8″-16, maszyny z USA",
+   "domyslny": "1/4″-20 UNC",
+   "rozmiary": [
+    {
+     "id": "#1-64 UNC",
+     "d_cal": 0.073,
+     "tpi": 64
+    },
+    {
+     "id": "#2-56 UNC",
+     "d_cal": 0.086,
+     "tpi": 56
+    },
+    {
+     "id": "#3-48 UNC",
+     "d_cal": 0.099,
+     "tpi": 48
+    },
+    {
+     "id": "#4-40 UNC",
+     "d_cal": 0.112,
+     "tpi": 40
+    },
+    {
+     "id": "#5-40 UNC",
+     "d_cal": 0.125,
+     "tpi": 40
+    },
+    {
+     "id": "#6-32 UNC",
+     "d_cal": 0.138,
+     "tpi": 32
+    },
+    {
+     "id": "#8-32 UNC",
+     "d_cal": 0.164,
+     "tpi": 32
+    },
+    {
+     "id": "#10-24 UNC",
+     "d_cal": 0.19,
+     "tpi": 24
+    },
+    {
+     "id": "#12-24 UNC",
+     "d_cal": 0.216,
+     "tpi": 24
+    },
+    {
+     "id": "1/4″-20 UNC",
+     "d_cal": 0.25,
+     "tpi": 20
+    },
+    {
+     "id": "5/16″-18 UNC",
+     "d_cal": 0.3125,
+     "tpi": 18
+    },
+    {
+     "id": "3/8″-16 UNC",
+     "d_cal": 0.375,
+     "tpi": 16
+    },
+    {
+     "id": "7/16″-14 UNC",
+     "d_cal": 0.4375,
+     "tpi": 14
+    },
+    {
+     "id": "1/2″-13 UNC",
+     "d_cal": 0.5,
+     "tpi": 13
+    },
+    {
+     "id": "9/16″-12 UNC",
+     "d_cal": 0.5625,
+     "tpi": 12
+    },
+    {
+     "id": "5/8″-11 UNC",
+     "d_cal": 0.625,
+     "tpi": 11
+    },
+    {
+     "id": "3/4″-10 UNC",
+     "d_cal": 0.75,
+     "tpi": 10
+    },
+    {
+     "id": "7/8″-9 UNC",
+     "d_cal": 0.875,
+     "tpi": 9
+    },
+    {
+     "id": "1″-8 UNC",
+     "d_cal": 1.0,
+     "tpi": 8
+    },
+    {
+     "id": "1-1/8″-7 UNC",
+     "d_cal": 1.125,
+     "tpi": 7
+    },
+    {
+     "id": "1-1/4″-7 UNC",
+     "d_cal": 1.25,
+     "tpi": 7
+    },
+    {
+     "id": "1-3/8″-6 UNC",
+     "d_cal": 1.375,
+     "tpi": 6
+    },
+    {
+     "id": "1-1/2″-6 UNC",
+     "d_cal": 1.5,
+     "tpi": 6
+    },
+    {
+     "id": "1-3/4″-5 UNC",
+     "d_cal": 1.75,
+     "tpi": 5
+    },
+    {
+     "id": "2″-4.5 UNC",
+     "d_cal": 2.0,
+     "tpi": 4.5
+    }
+   ]
+  },
+  {
+   "id": "UNF",
+   "nazwy": {
+    "pl": "UNF — calowy drobnozwojny",
+    "en": "Unified fine"
+   },
+   "norma": "ASME B1.1",
+   "forma": "UN",
+   "status": "potwierdzone",
+   "zrodla": [
+    "uts_wiki"
+   ],
+   "zastosowania_pl": "Lotnictwo, motoryzacja USA, złącza hydrauliczne",
+   "domyslny": "1/4″-28 UNF",
+   "rozmiary": [
+    {
+     "id": "#0-80 UNF",
+     "d_cal": 0.06,
+     "tpi": 80
+    },
+    {
+     "id": "#1-72 UNF",
+     "d_cal": 0.073,
+     "tpi": 72
+    },
+    {
+     "id": "#2-64 UNF",
+     "d_cal": 0.086,
+     "tpi": 64
+    },
+    {
+     "id": "#3-56 UNF",
+     "d_cal": 0.099,
+     "tpi": 56
+    },
+    {
+     "id": "#4-48 UNF",
+     "d_cal": 0.112,
+     "tpi": 48
+    },
+    {
+     "id": "#5-44 UNF",
+     "d_cal": 0.125,
+     "tpi": 44
+    },
+    {
+     "id": "#6-40 UNF",
+     "d_cal": 0.138,
+     "tpi": 40
+    },
+    {
+     "id": "#8-36 UNF",
+     "d_cal": 0.164,
+     "tpi": 36
+    },
+    {
+     "id": "#10-32 UNF",
+     "d_cal": 0.19,
+     "tpi": 32
+    },
+    {
+     "id": "#12-28 UNF",
+     "d_cal": 0.216,
+     "tpi": 28
+    },
+    {
+     "id": "1/4″-28 UNF",
+     "d_cal": 0.25,
+     "tpi": 28
+    },
+    {
+     "id": "5/16″-24 UNF",
+     "d_cal": 0.3125,
+     "tpi": 24
+    },
+    {
+     "id": "3/8″-24 UNF",
+     "d_cal": 0.375,
+     "tpi": 24
+    },
+    {
+     "id": "7/16″-20 UNF",
+     "d_cal": 0.4375,
+     "tpi": 20
+    },
+    {
+     "id": "1/2″-20 UNF",
+     "d_cal": 0.5,
+     "tpi": 20
+    },
+    {
+     "id": "9/16″-18 UNF",
+     "d_cal": 0.5625,
+     "tpi": 18
+    },
+    {
+     "id": "5/8″-18 UNF",
+     "d_cal": 0.625,
+     "tpi": 18
+    },
+    {
+     "id": "3/4″-16 UNF",
+     "d_cal": 0.75,
+     "tpi": 16
+    },
+    {
+     "id": "7/8″-14 UNF",
+     "d_cal": 0.875,
+     "tpi": 14
+    },
+    {
+     "id": "1″-12 UNF",
+     "d_cal": 1.0,
+     "tpi": 12
+    },
+    {
+     "id": "1-1/8″-12 UNF",
+     "d_cal": 1.125,
+     "tpi": 12
+    },
+    {
+     "id": "1-1/4″-12 UNF",
+     "d_cal": 1.25,
+     "tpi": 12
+    },
+    {
+     "id": "1-3/8″-12 UNF",
+     "d_cal": 1.375,
+     "tpi": 12
+    },
+    {
+     "id": "1-1/2″-12 UNF",
+     "d_cal": 1.5,
+     "tpi": 12
+    }
+   ]
+  },
+  {
+   "id": "UNEF",
+   "nazwy": {
+    "pl": "UNEF — calowy bardzo drobny",
+    "en": "Unified extra fine"
+   },
+   "norma": "ASME B1.1",
+   "forma": "UN",
+   "status": "potwierdzone",
+   "zrodla": [
+    "uts_wiki"
+   ],
+   "zastosowania_pl": "Cienkościenne tuleje, optyka, przyrządy",
+   "domyslny": "1/4″-32 UNEF",
+   "rozmiary": [
+    {
+     "id": "#12-32 UNEF",
+     "d_cal": 0.216,
+     "tpi": 32
+    },
+    {
+     "id": "1/4″-32 UNEF",
+     "d_cal": 0.25,
+     "tpi": 32
+    },
+    {
+     "id": "5/16″-32 UNEF",
+     "d_cal": 0.3125,
+     "tpi": 32
+    },
+    {
+     "id": "3/8″-32 UNEF",
+     "d_cal": 0.375,
+     "tpi": 32
+    },
+    {
+     "id": "7/16″-28 UNEF",
+     "d_cal": 0.4375,
+     "tpi": 28
+    },
+    {
+     "id": "1/2″-28 UNEF",
+     "d_cal": 0.5,
+     "tpi": 28
+    },
+    {
+     "id": "9/16″-24 UNEF",
+     "d_cal": 0.5625,
+     "tpi": 24
+    },
+    {
+     "id": "5/8″-24 UNEF",
+     "d_cal": 0.625,
+     "tpi": 24
+    },
+    {
+     "id": "3/4″-20 UNEF",
+     "d_cal": 0.75,
+     "tpi": 20
+    },
+    {
+     "id": "7/8″-20 UNEF",
+     "d_cal": 0.875,
+     "tpi": 20
+    },
+    {
+     "id": "1″-20 UNEF",
+     "d_cal": 1.0,
+     "tpi": 20
+    }
+   ]
+  },
+  {
+   "id": "UN",
+   "nazwy": {
+    "pl": "UN — stały skok i złącza",
+    "en": "Unified constant pitch"
+   },
+   "norma": "ASME B1.1 / SAE J514 / J1453",
+   "forma": "UN",
+   "status": "zrodlo_wtorne",
+   "zrodla": [
+    "uts_wiki",
+    "jic_titan",
+    "jic_hd",
+    "orfs_parker"
+   ],
+   "zastosowania_pl": "Hydraulika SAE: JIC 37°, ORFS; kamery przemysłowe C/CS-mount",
+   "domyslny": "JIC -6 9/16″-18 UNF",
+   "rozmiary": [
+    {
+     "id": "C-mount 1″-32 UN",
+     "d_cal": 1.0,
+     "tpi": 32
+    },
+    {
+     "id": "JIC -2 5/16″-24 UNF",
+     "d_cal": 0.3125,
+     "tpi": 24
+    },
+    {
+     "id": "JIC -3 3/8″-24 UNF",
+     "d_cal": 0.375,
+     "tpi": 24
+    },
+    {
+     "id": "JIC -4 7/16″-20 UNF",
+     "d_cal": 0.4375,
+     "tpi": 20
+    },
+    {
+     "id": "JIC -5 1/2″-20 UNF",
+     "d_cal": 0.5,
+     "tpi": 20
+    },
+    {
+     "id": "JIC -6 9/16″-18 UNF",
+     "d_cal": 0.5625,
+     "tpi": 18
+    },
+    {
+     "id": "JIC -8 3/4″-16 UNF",
+     "d_cal": 0.75,
+     "tpi": 16
+    },
+    {
+     "id": "JIC -10 7/8″-14 UNF",
+     "d_cal": 0.875,
+     "tpi": 14
+    },
+    {
+     "id": "JIC -12 1-1/16″-12 UN",
+     "d_cal": 1.0625,
+     "tpi": 12
+    },
+    {
+     "id": "JIC -14 1-3/16″-12 UN",
+     "d_cal": 1.1875,
+     "tpi": 12
+    },
+    {
+     "id": "JIC -16 1-5/16″-12 UN",
+     "d_cal": 1.3125,
+     "tpi": 12
+    },
+    {
+     "id": "JIC -20 1-5/8″-12 UN",
+     "d_cal": 1.625,
+     "tpi": 12
+    },
+    {
+     "id": "JIC -24 1-7/8″-12 UN",
+     "d_cal": 1.875,
+     "tpi": 12
+    },
+    {
+     "id": "JIC -32 2-1/2″-12 UN",
+     "d_cal": 2.5,
+     "tpi": 12
+    },
+    {
+     "id": "ORFS -4 9/16″-18 UNF",
+     "d_cal": 0.5625,
+     "tpi": 18,
+     "status": "do_odbioru"
+    },
+    {
+     "id": "ORFS -6 11/16″-16 UN",
+     "d_cal": 0.6875,
+     "tpi": 16,
+     "status": "do_odbioru"
+    },
+    {
+     "id": "ORFS -8 13/16″-16 UN",
+     "d_cal": 0.8125,
+     "tpi": 16,
+     "status": "do_odbioru"
+    },
+    {
+     "id": "ORFS -10 1″-14 UN",
+     "d_cal": 1.0,
+     "tpi": 14,
+     "status": "do_odbioru"
+    },
+    {
+     "id": "ORFS -12 1-3/16″-12 UN",
+     "d_cal": 1.1875,
+     "tpi": 12,
+     "status": "zrodlo_wtorne"
+    },
+    {
+     "id": "ORFS -16 1-7/16″-12 UN",
+     "d_cal": 1.4375,
+     "tpi": 12,
+     "status": "zrodlo_wtorne"
+    },
+    {
+     "id": "ORFS -20 1-11/16″-12 UN",
+     "d_cal": 1.6875,
+     "tpi": 12,
+     "status": "zrodlo_wtorne"
+    },
+    {
+     "id": "ORFS -24 2″-12 UN",
+     "d_cal": 2.0,
+     "tpi": 12,
+     "status": "zrodlo_wtorne"
+    }
+   ]
+  },
+  {
+   "id": "BSW",
+   "nazwy": {
+    "pl": "BSW — Whitworth zwykły",
+    "en": "British Standard Whitworth"
+   },
+   "norma": "BS 84",
+   "forma": "W",
+   "status": "potwierdzone",
+   "zrodla": [
+    "bsw_wiki"
+   ],
+   "zastosowania_pl": "Starsze maszyny brytyjskie i europejskie, statywy 3/8″",
+   "domyslny": "1/4″ BSW",
+   "rozmiary": [
+    {
+     "id": "1/8″ BSW",
+     "d_cal": 0.125,
+     "tpi": 40
+    },
+    {
+     "id": "3/16″ BSW",
+     "d_cal": 0.1875,
+     "tpi": 24
+    },
+    {
+     "id": "1/4″ BSW",
+     "d_cal": 0.25,
+     "tpi": 20
+    },
+    {
+     "id": "5/16″ BSW",
+     "d_cal": 0.3125,
+     "tpi": 18
+    },
+    {
+     "id": "3/8″ BSW",
+     "d_cal": 0.375,
+     "tpi": 16
+    },
+    {
+     "id": "7/16″ BSW",
+     "d_cal": 0.4375,
+     "tpi": 14
+    },
+    {
+     "id": "1/2″ BSW",
+     "d_cal": 0.5,
+     "tpi": 12
+    },
+    {
+     "id": "9/16″ BSW",
+     "d_cal": 0.5625,
+     "tpi": 12
+    },
+    {
+     "id": "5/8″ BSW",
+     "d_cal": 0.625,
+     "tpi": 11
+    },
+    {
+     "id": "11/16″ BSW",
+     "d_cal": 0.6875,
+     "tpi": 11
+    },
+    {
+     "id": "3/4″ BSW",
+     "d_cal": 0.75,
+     "tpi": 10
+    },
+    {
+     "id": "13/16″ BSW",
+     "d_cal": 0.8125,
+     "tpi": 10
+    },
+    {
+     "id": "7/8″ BSW",
+     "d_cal": 0.875,
+     "tpi": 9
+    },
+    {
+     "id": "15/16″ BSW",
+     "d_cal": 0.9375,
+     "tpi": 9
+    },
+    {
+     "id": "1″ BSW",
+     "d_cal": 1.0,
+     "tpi": 8
+    },
+    {
+     "id": "1-1/8″ BSW",
+     "d_cal": 1.125,
+     "tpi": 7
+    },
+    {
+     "id": "1-1/4″ BSW",
+     "d_cal": 1.25,
+     "tpi": 7
+    },
+    {
+     "id": "1-3/8″ BSW",
+     "d_cal": 1.375,
+     "tpi": 6
+    },
+    {
+     "id": "1-1/2″ BSW",
+     "d_cal": 1.5,
+     "tpi": 6
+    },
+    {
+     "id": "1-5/8″ BSW",
+     "d_cal": 1.625,
+     "tpi": 5
+    },
+    {
+     "id": "1-3/4″ BSW",
+     "d_cal": 1.75,
+     "tpi": 5
+    },
+    {
+     "id": "1-7/8″ BSW",
+     "d_cal": 1.875,
+     "tpi": 4.5
+    },
+    {
+     "id": "2″ BSW",
+     "d_cal": 2.0,
+     "tpi": 4.5
+    }
+   ]
+  },
+  {
+   "id": "BSF",
+   "nazwy": {
+    "pl": "BSF — Whitworth drobnozwojny",
+    "en": "British Standard Fine"
+   },
+   "norma": "BS 84",
+   "forma": "W",
+   "status": "potwierdzone",
+   "zrodla": [
+    "bsf_torq",
+    "bsf_tab"
+   ],
+   "zastosowania_pl": "Motocykle i samochody brytyjskie sprzed 1970",
+   "domyslny": "1/4″ BSF",
+   "rozmiary": [
+    {
+     "id": "3/16″ BSF",
+     "d_cal": 0.1875,
+     "tpi": 32
+    },
+    {
+     "id": "7/32″ BSF",
+     "d_cal": 0.21875,
+     "tpi": 28
+    },
+    {
+     "id": "1/4″ BSF",
+     "d_cal": 0.25,
+     "tpi": 26
+    },
+    {
+     "id": "9/32″ BSF",
+     "d_cal": 0.28125,
+     "tpi": 26
+    },
+    {
+     "id": "5/16″ BSF",
+     "d_cal": 0.3125,
+     "tpi": 22
+    },
+    {
+     "id": "3/8″ BSF",
+     "d_cal": 0.375,
+     "tpi": 20
+    },
+    {
+     "id": "7/16″ BSF",
+     "d_cal": 0.4375,
+     "tpi": 18
+    },
+    {
+     "id": "1/2″ BSF",
+     "d_cal": 0.5,
+     "tpi": 16
+    },
+    {
+     "id": "9/16″ BSF",
+     "d_cal": 0.5625,
+     "tpi": 16
+    },
+    {
+     "id": "5/8″ BSF",
+     "d_cal": 0.625,
+     "tpi": 14
+    },
+    {
+     "id": "11/16″ BSF",
+     "d_cal": 0.6875,
+     "tpi": 14
+    },
+    {
+     "id": "3/4″ BSF",
+     "d_cal": 0.75,
+     "tpi": 12
+    },
+    {
+     "id": "13/16″ BSF",
+     "d_cal": 0.8125,
+     "tpi": 12
+    },
+    {
+     "id": "7/8″ BSF",
+     "d_cal": 0.875,
+     "tpi": 11
+    },
+    {
+     "id": "1″ BSF",
+     "d_cal": 1.0,
+     "tpi": 10
+    },
+    {
+     "id": "1-1/8″ BSF",
+     "d_cal": 1.125,
+     "tpi": 9
+    },
+    {
+     "id": "1-1/4″ BSF",
+     "d_cal": 1.25,
+     "tpi": 9
+    },
+    {
+     "id": "1-3/8″ BSF",
+     "d_cal": 1.375,
+     "tpi": 8
+    },
+    {
+     "id": "1-1/2″ BSF",
+     "d_cal": 1.5,
+     "tpi": 8
+    },
+    {
+     "id": "1-5/8″ BSF",
+     "d_cal": 1.625,
+     "tpi": 8
+    },
+    {
+     "id": "1-3/4″ BSF",
+     "d_cal": 1.75,
+     "tpi": 7
+    },
+    {
+     "id": "2″ BSF",
+     "d_cal": 2.0,
+     "tpi": 7
+    }
+   ]
+  },
+  {
+   "id": "BA",
+   "nazwy": {
+    "pl": "BA — British Association",
+    "en": "British Association"
+   },
+   "norma": "BS 93",
+   "forma": "BA",
+   "status": "potwierdzone",
+   "zrodla": [
+    "ba_wiki"
+   ],
+   "zastosowania_pl": "Elektronika, zegarmistrzostwo, modelarstwo",
+   "domyslny": "4BA",
+   "rozmiary": [
+    {
+     "id": "0BA",
+     "d_mm": 6.0,
+     "p_mm": 1.0
+    },
+    {
+     "id": "1BA",
+     "d_mm": 5.3,
+     "p_mm": 0.9
+    },
+    {
+     "id": "2BA",
+     "d_mm": 4.7,
+     "p_mm": 0.81
+    },
+    {
+     "id": "3BA",
+     "d_mm": 4.1,
+     "p_mm": 0.73
+    },
+    {
+     "id": "4BA",
+     "d_mm": 3.6,
+     "p_mm": 0.66
+    },
+    {
+     "id": "5BA",
+     "d_mm": 3.2,
+     "p_mm": 0.59
+    },
+    {
+     "id": "6BA",
+     "d_mm": 2.8,
+     "p_mm": 0.53
+    },
+    {
+     "id": "7BA",
+     "d_mm": 2.5,
+     "p_mm": 0.48
+    },
+    {
+     "id": "8BA",
+     "d_mm": 2.2,
+     "p_mm": 0.43
+    },
+    {
+     "id": "9BA",
+     "d_mm": 1.9,
+     "p_mm": 0.39
+    },
+    {
+     "id": "10BA",
+     "d_mm": 1.7,
+     "p_mm": 0.35
+    }
+   ]
+  },
+  {
+   "id": "ACME",
+   "nazwy": {
+    "pl": "ACME — trapezowy calowy",
+    "en": "Acme general purpose"
+   },
+   "norma": "ASME B1.5",
+   "forma": "ACME",
+   "status": "wyprowadzone",
+   "zrodla": [
+    "acme"
+   ],
+   "zastosowania_pl": "Śruby pociągowe i podnośniki (USA)",
+   "domyslny": "ACME-1-5",
+   "rozmiary": [
+    {
+     "id": "ACME-0.875-6",
+     "d_mm": 22.225,
+     "tpi": 6
+    },
+    {
+     "id": "ACME-0.875-5",
+     "d_mm": 22.225,
+     "tpi": 5
+    },
+    {
+     "id": "ACME-1-10",
+     "d_mm": 25.4,
+     "tpi": 10
+    },
+    {
+     "id": "ACME-1-8",
+     "d_mm": 25.4,
+     "tpi": 8
+    },
+    {
+     "id": "ACME-1-7",
+     "d_mm": 25.4,
+     "tpi": 7
+    },
+    {
+     "id": "ACME-1-6",
+     "d_mm": 25.4,
+     "tpi": 6
+    },
+    {
+     "id": "ACME-1-5",
+     "d_mm": 25.4,
+     "tpi": 5
+    },
+    {
+     "id": "ACME-1-4",
+     "d_mm": 25.4,
+     "tpi": 4
+    },
+    {
+     "id": "ACME-1.125-5",
+     "d_mm": 28.575,
+     "tpi": 5
+    },
+    {
+     "id": "ACME-1.25-16",
+     "d_mm": 31.75,
+     "tpi": 16
+    },
+    {
+     "id": "ACME-1.25-5",
+     "d_mm": 31.75,
+     "tpi": 5
+    },
+    {
+     "id": "ACME-1.25-4",
+     "d_mm": 31.75,
+     "tpi": 4
+    },
+    {
+     "id": "ACME-1.375-4",
+     "d_mm": 34.925,
+     "tpi": 4
+    },
+    {
+     "id": "ACME-1.5-10",
+     "d_mm": 38.1,
+     "tpi": 10
+    },
+    {
+     "id": "ACME-1.5-5",
+     "d_mm": 38.1,
+     "tpi": 5
+    },
+    {
+     "id": "ACME-1.5-4",
+     "d_mm": 38.1,
+     "tpi": 4
+    },
+    {
+     "id": "ACME-1.75-4",
+     "d_mm": 44.45,
+     "tpi": 4
+    }
+   ]
+  },
+  {
+   "id": "STUB",
+   "nazwy": {
+    "pl": "Stub ACME — obniżony",
+    "en": "Stub Acme"
+   },
+   "norma": "ASME B1.8",
+   "forma": "STUB",
+   "status": "przyblizone",
+   "zrodla": [
+    "acme"
+   ],
+   "zastosowania_pl": "Śruby o płytkim zarysie, cienkie ścianki",
+   "domyslny": "Stub-1-5",
+   "rozmiary": [
+    {
+     "id": "Stub-0.875-6",
+     "d_mm": 22.225,
+     "tpi": 6
+    },
+    {
+     "id": "Stub-0.875-5",
+     "d_mm": 22.225,
+     "tpi": 5
+    },
+    {
+     "id": "Stub-1-10",
+     "d_mm": 25.4,
+     "tpi": 10
+    },
+    {
+     "id": "Stub-1-8",
+     "d_mm": 25.4,
+     "tpi": 8
+    },
+    {
+     "id": "Stub-1-7",
+     "d_mm": 25.4,
+     "tpi": 7
+    },
+    {
+     "id": "Stub-1-6",
+     "d_mm": 25.4,
+     "tpi": 6
+    },
+    {
+     "id": "Stub-1-5",
+     "d_mm": 25.4,
+     "tpi": 5
+    },
+    {
+     "id": "Stub-1-4",
+     "d_mm": 25.4,
+     "tpi": 4
+    },
+    {
+     "id": "Stub-1.125-5",
+     "d_mm": 28.575,
+     "tpi": 5
+    },
+    {
+     "id": "Stub-1.25-16",
+     "d_mm": 31.75,
+     "tpi": 16
+    },
+    {
+     "id": "Stub-1.25-5",
+     "d_mm": 31.75,
+     "tpi": 5
+    },
+    {
+     "id": "Stub-1.25-4",
+     "d_mm": 31.75,
+     "tpi": 4
+    },
+    {
+     "id": "Stub-1.375-4",
+     "d_mm": 34.925,
+     "tpi": 4
+    },
+    {
+     "id": "Stub-1.5-10",
+     "d_mm": 38.1,
+     "tpi": 10
+    },
+    {
+     "id": "Stub-1.5-5",
+     "d_mm": 38.1,
+     "tpi": 5
+    },
+    {
+     "id": "Stub-1.5-4",
+     "d_mm": 38.1,
+     "tpi": 4
+    },
+    {
+     "id": "Stub-1.75-4",
+     "d_mm": 44.45,
+     "tpi": 4
+    }
+   ]
+  },
+  {
+   "id": "S",
+   "nazwy": {
+    "pl": "S — piłowy",
+    "en": "Metric buttress"
+   },
+   "norma": "DIN 513",
+   "forma": "S",
+   "status": "wyprowadzone",
+   "zrodla": [
+    "din513_is"
+   ],
+   "zastosowania_pl": "Prasy, imadła, siłowniki: duża siła w jedną stronę",
+   "domyslny": "S20x4",
+   "rozmiary": [
+    {
+     "id": "S10x2",
+     "d_mm": 10,
+     "p_mm": 2
+    },
+    {
+     "id": "S12x3",
+     "d_mm": 12,
+     "p_mm": 3
+    },
+    {
+     "id": "S14x3",
+     "d_mm": 14,
+     "p_mm": 3
+    },
+    {
+     "id": "S16x4",
+     "d_mm": 16,
+     "p_mm": 4
+    },
+    {
+     "id": "S18x4",
+     "d_mm": 18,
+     "p_mm": 4
+    },
+    {
+     "id": "S20x4",
+     "d_mm": 20,
+     "p_mm": 4
+    },
+    {
+     "id": "S22x5",
+     "d_mm": 22,
+     "p_mm": 5
+    },
+    {
+     "id": "S24x5",
+     "d_mm": 24,
+     "p_mm": 5
+    },
+    {
+     "id": "S26x5",
+     "d_mm": 26,
+     "p_mm": 5
+    },
+    {
+     "id": "S28x5",
+     "d_mm": 28,
+     "p_mm": 5
+    },
+    {
+     "id": "S30x6",
+     "d_mm": 30,
+     "p_mm": 6
+    },
+    {
+     "id": "S32x6",
+     "d_mm": 32,
+     "p_mm": 6
+    },
+    {
+     "id": "S34x6",
+     "d_mm": 34,
+     "p_mm": 6
+    },
+    {
+     "id": "S36x6",
+     "d_mm": 36,
+     "p_mm": 6
+    },
+    {
+     "id": "S38x7",
+     "d_mm": 38,
+     "p_mm": 7
+    },
+    {
+     "id": "S40x7",
+     "d_mm": 40,
+     "p_mm": 7
+    },
+    {
+     "id": "S42x7",
+     "d_mm": 42,
+     "p_mm": 7
+    },
+    {
+     "id": "S44x7",
+     "d_mm": 44,
+     "p_mm": 7
+    },
+    {
+     "id": "S46x8",
+     "d_mm": 46,
+     "p_mm": 8
+    },
+    {
+     "id": "S48x8",
+     "d_mm": 48,
+     "p_mm": 8
+    },
+    {
+     "id": "S50x8",
+     "d_mm": 50,
+     "p_mm": 8
+    },
+    {
+     "id": "S52x8",
+     "d_mm": 52,
+     "p_mm": 8
+    },
+    {
+     "id": "S55x9",
+     "d_mm": 55,
+     "p_mm": 9
+    },
+    {
+     "id": "S60x9",
+     "d_mm": 60,
+     "p_mm": 9
+    },
+    {
+     "id": "S65x10",
+     "d_mm": 65,
+     "p_mm": 10
+    },
+    {
+     "id": "S70x10",
+     "d_mm": 70,
+     "p_mm": 10
+    },
+    {
+     "id": "S75x10",
+     "d_mm": 75,
+     "p_mm": 10
+    },
+    {
+     "id": "S80x10",
+     "d_mm": 80,
+     "p_mm": 10
+    },
+    {
+     "id": "S85x12",
+     "d_mm": 85,
+     "p_mm": 12
+    },
+    {
+     "id": "S90x12",
+     "d_mm": 90,
+     "p_mm": 12
+    },
+    {
+     "id": "S95x12",
+     "d_mm": 95,
+     "p_mm": 12
+    },
+    {
+     "id": "S100x12",
+     "d_mm": 100,
+     "p_mm": 12
+    },
+    {
+     "id": "S105x12",
+     "d_mm": 105,
+     "p_mm": 12
+    },
+    {
+     "id": "S110x12",
+     "d_mm": 110,
+     "p_mm": 12
+    },
+    {
+     "id": "S115x14",
+     "d_mm": 115,
+     "p_mm": 14
+    },
+    {
+     "id": "S120x14",
+     "d_mm": 120,
+     "p_mm": 14
+    },
+    {
+     "id": "S125x14",
+     "d_mm": 125,
+     "p_mm": 14
+    },
+    {
+     "id": "S130x14",
+     "d_mm": 130,
+     "p_mm": 14
+    },
+    {
+     "id": "S135x14",
+     "d_mm": 135,
+     "p_mm": 14
+    },
+    {
+     "id": "S140x14",
+     "d_mm": 140,
+     "p_mm": 14
+    },
+    {
+     "id": "S145x14",
+     "d_mm": 145,
+     "p_mm": 14
+    },
+    {
+     "id": "S150x16",
+     "d_mm": 150,
+     "p_mm": 16
+    },
+    {
+     "id": "S155x16",
+     "d_mm": 155,
+     "p_mm": 16
+    },
+    {
+     "id": "S160x16",
+     "d_mm": 160,
+     "p_mm": 16
+    },
+    {
+     "id": "S165x16",
+     "d_mm": 165,
+     "p_mm": 16
+    },
+    {
+     "id": "S170x16",
+     "d_mm": 170,
+     "p_mm": 16
+    },
+    {
+     "id": "S175x16",
+     "d_mm": 175,
+     "p_mm": 16
+    },
+    {
+     "id": "S180x18",
+     "d_mm": 180,
+     "p_mm": 18
+    },
+    {
+     "id": "S185x18",
+     "d_mm": 185,
+     "p_mm": 18
+    },
+    {
+     "id": "S190x18",
+     "d_mm": 190,
+     "p_mm": 18
+    },
+    {
+     "id": "S195x18",
+     "d_mm": 195,
+     "p_mm": 18
+    },
+    {
+     "id": "S200x18",
+     "d_mm": 200,
+     "p_mm": 18
+    },
+    {
+     "id": "S210x20",
+     "d_mm": 210,
+     "p_mm": 20
+    },
+    {
+     "id": "S220x20",
+     "d_mm": 220,
+     "p_mm": 20
+    },
+    {
+     "id": "S230x20",
+     "d_mm": 230,
+     "p_mm": 20
+    },
+    {
+     "id": "S240x22",
+     "d_mm": 240,
+     "p_mm": 22
+    },
+    {
+     "id": "S250x22",
+     "d_mm": 250,
+     "p_mm": 22
+    },
+    {
+     "id": "S260x22",
+     "d_mm": 260,
+     "p_mm": 22
+    },
+    {
+     "id": "S270x24",
+     "d_mm": 270,
+     "p_mm": 24
+    },
+    {
+     "id": "S280x24",
+     "d_mm": 280,
+     "p_mm": 24
+    },
+    {
+     "id": "S290x24",
+     "d_mm": 290,
+     "p_mm": 24
+    },
+    {
+     "id": "S300x24",
+     "d_mm": 300,
+     "p_mm": 24
+    }
+   ]
+  },
+  {
+   "id": "Rd",
+   "nazwy": {
+    "pl": "Rd — okrągły",
+    "en": "Knuckle"
+   },
+   "norma": "DIN 405",
+   "forma": "RD",
+   "status": "przyblizone",
+   "zrodla": [
+    "din405_hug"
+   ],
+   "zastosowania_pl": "Armatura pożarnicza, sprzęgi kolejowe, zanieczyszczone środowisko",
+   "domyslny": "Rd20x1/8",
+   "rozmiary": [
+    {
+     "id": "Rd8x1/10",
+     "d_mm": 8,
+     "tpi": 10
+    },
+    {
+     "id": "Rd9x1/10",
+     "d_mm": 9,
+     "tpi": 10
+    },
+    {
+     "id": "Rd10x1/10",
+     "d_mm": 10,
+     "tpi": 10
+    },
+    {
+     "id": "Rd11x1/10",
+     "d_mm": 11,
+     "tpi": 10
+    },
+    {
+     "id": "Rd12x1/10",
+     "d_mm": 12,
+     "tpi": 10
+    },
+    {
+     "id": "Rd14x1/8",
+     "d_mm": 14,
+     "tpi": 8
+    },
+    {
+     "id": "Rd16x1/8",
+     "d_mm": 16,
+     "tpi": 8
+    },
+    {
+     "id": "Rd18x1/8",
+     "d_mm": 18,
+     "tpi": 8
+    },
+    {
+     "id": "Rd20x1/8",
+     "d_mm": 20,
+     "tpi": 8
+    },
+    {
+     "id": "Rd22x1/8",
+     "d_mm": 22,
+     "tpi": 8
+    },
+    {
+     "id": "Rd24x1/8",
+     "d_mm": 24,
+     "tpi": 8
+    },
+    {
+     "id": "Rd28x1/8",
+     "d_mm": 28,
+     "tpi": 8
+    },
+    {
+     "id": "Rd30x1/8",
+     "d_mm": 30,
+     "tpi": 8
+    },
+    {
+     "id": "Rd32x1/8",
+     "d_mm": 32,
+     "tpi": 8
+    },
+    {
+     "id": "Rd34x1/8",
+     "d_mm": 34,
+     "tpi": 8
+    },
+    {
+     "id": "Rd36x1/8",
+     "d_mm": 36,
+     "tpi": 8
+    },
+    {
+     "id": "Rd38x1/8",
+     "d_mm": 38,
+     "tpi": 8
+    },
+    {
+     "id": "Rd40x1/6",
+     "d_mm": 40,
+     "tpi": 6
+    },
+    {
+     "id": "Rd42x1/6",
+     "d_mm": 42,
+     "tpi": 6
+    },
+    {
+     "id": "Rd44x1/6",
+     "d_mm": 44,
+     "tpi": 6
+    },
+    {
+     "id": "Rd46x1/6",
+     "d_mm": 46,
+     "tpi": 6
+    },
+    {
+     "id": "Rd48x1/6",
+     "d_mm": 48,
+     "tpi": 6
+    },
+    {
+     "id": "Rd50x1/6",
+     "d_mm": 50,
+     "tpi": 6
+    },
+    {
+     "id": "Rd52x1/6",
+     "d_mm": 52,
+     "tpi": 6
+    },
+    {
+     "id": "Rd55x1/6",
+     "d_mm": 55,
+     "tpi": 6
+    },
+    {
+     "id": "Rd58x1/6",
+     "d_mm": 58,
+     "tpi": 6
+    },
+    {
+     "id": "Rd60x1/6",
+     "d_mm": 60,
+     "tpi": 6
+    },
+    {
+     "id": "Rd62x1/6",
+     "d_mm": 62,
+     "tpi": 6
+    },
+    {
+     "id": "Rd65x1/6",
+     "d_mm": 65,
+     "tpi": 6
+    },
+    {
+     "id": "Rd68x1/6",
+     "d_mm": 68,
+     "tpi": 6
+    },
+    {
+     "id": "Rd70x1/6",
+     "d_mm": 70,
+     "tpi": 6
+    },
+    {
+     "id": "Rd72x1/6",
+     "d_mm": 72,
+     "tpi": 6
+    },
+    {
+     "id": "Rd75x1/6",
+     "d_mm": 75,
+     "tpi": 6
+    },
+    {
+     "id": "Rd78x1/6",
+     "d_mm": 78,
+     "tpi": 6
+    },
+    {
+     "id": "Rd80x1/6",
+     "d_mm": 80,
+     "tpi": 6
+    },
+    {
+     "id": "Rd82x1/6",
+     "d_mm": 82,
+     "tpi": 6
+    },
+    {
+     "id": "Rd85x1/6",
+     "d_mm": 85,
+     "tpi": 6
+    },
+    {
+     "id": "Rd88x1/6",
+     "d_mm": 88,
+     "tpi": 6
+    },
+    {
+     "id": "Rd90x1/6",
+     "d_mm": 90,
+     "tpi": 6
+    },
+    {
+     "id": "Rd92x1/6",
+     "d_mm": 92,
+     "tpi": 6
+    },
+    {
+     "id": "Rd95x1/6",
+     "d_mm": 95,
+     "tpi": 6
+    },
+    {
+     "id": "Rd98x1/6",
+     "d_mm": 98,
+     "tpi": 6
+    },
+    {
+     "id": "Rd100x1/6",
+     "d_mm": 100,
+     "tpi": 6
+    },
+    {
+     "id": "Rd105x1/4",
+     "d_mm": 105,
+     "tpi": 4
+    },
+    {
+     "id": "Rd110x1/4",
+     "d_mm": 110,
+     "tpi": 4
+    },
+    {
+     "id": "Rd115x1/4",
+     "d_mm": 115,
+     "tpi": 4
+    },
+    {
+     "id": "Rd120x1/4",
+     "d_mm": 120,
+     "tpi": 4
+    },
+    {
+     "id": "Rd125x1/4",
+     "d_mm": 125,
+     "tpi": 4
+    },
+    {
+     "id": "Rd130x1/4",
+     "d_mm": 130,
+     "tpi": 4
+    },
+    {
+     "id": "Rd135x1/4",
+     "d_mm": 135,
+     "tpi": 4
+    },
+    {
+     "id": "Rd140x1/4",
+     "d_mm": 140,
+     "tpi": 4
+    },
+    {
+     "id": "Rd145x1/4",
+     "d_mm": 145,
+     "tpi": 4
+    },
+    {
+     "id": "Rd150x1/4",
+     "d_mm": 150,
+     "tpi": 4
+    },
+    {
+     "id": "Rd155x1/4",
+     "d_mm": 155,
+     "tpi": 4
+    },
+    {
+     "id": "Rd160x1/4",
+     "d_mm": 160,
+     "tpi": 4
+    },
+    {
+     "id": "Rd165x1/4",
+     "d_mm": 165,
+     "tpi": 4
+    },
+    {
+     "id": "Rd170x1/4",
+     "d_mm": 170,
+     "tpi": 4
+    },
+    {
+     "id": "Rd175x1/4",
+     "d_mm": 175,
+     "tpi": 4
+    },
+    {
+     "id": "Rd180x1/4",
+     "d_mm": 180,
+     "tpi": 4
+    },
+    {
+     "id": "Rd185x1/4",
+     "d_mm": 185,
+     "tpi": 4
+    },
+    {
+     "id": "Rd190x1/4",
+     "d_mm": 190,
+     "tpi": 4
+    },
+    {
+     "id": "Rd195x1/4",
+     "d_mm": 195,
+     "tpi": 4
+    },
+    {
+     "id": "Rd200x1/4",
+     "d_mm": 200,
+     "tpi": 4
+    }
+   ]
+  },
+  {
+   "id": "Kw",
+   "nazwy": {
+    "pl": "Prostokątny",
+    "en": "Square"
+   },
+   "norma": "Brak normy",
+   "forma": "KW",
+   "status": "eksperymentalne",
+   "zrodla": [],
+   "zastosowania_pl": "Napędy i prasy ręczne, druk 3D dużych gwintów",
+   "domyslny": "Kw20x4",
+   "rozmiary": [
+    {
+     "id": "Kw8x1.5",
+     "d_mm": 8,
+     "p_mm": 1.5
+    },
+    {
+     "id": "Kw9x1.5",
+     "d_mm": 9,
+     "p_mm": 1.5
+    },
+    {
+     "id": "Kw9x2",
+     "d_mm": 9,
+     "p_mm": 2
+    },
+    {
+     "id": "Kw10x1.5",
+     "d_mm": 10,
+     "p_mm": 1.5
+    },
+    {
+     "id": "Kw10x2",
+     "d_mm": 10,
+     "p_mm": 2
+    },
+    {
+     "id": "Kw11x2",
+     "d_mm": 11,
+     "p_mm": 2
+    },
+    {
+     "id": "Kw11x3",
+     "d_mm": 11,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw12x2",
+     "d_mm": 12,
+     "p_mm": 2
+    },
+    {
+     "id": "Kw12x3",
+     "d_mm": 12,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw14x2",
+     "d_mm": 14,
+     "p_mm": 2
+    },
+    {
+     "id": "Kw14x3",
+     "d_mm": 14,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw16x2",
+     "d_mm": 16,
+     "p_mm": 2
+    },
+    {
+     "id": "Kw16x4",
+     "d_mm": 16,
+     "p_mm": 4
+    },
+    {
+     "id": "Kw18x2",
+     "d_mm": 18,
+     "p_mm": 2
+    },
+    {
+     "id": "Kw18x4",
+     "d_mm": 18,
+     "p_mm": 4
+    },
+    {
+     "id": "Kw20x2",
+     "d_mm": 20,
+     "p_mm": 2
+    },
+    {
+     "id": "Kw20x4",
+     "d_mm": 20,
+     "p_mm": 4
+    },
+    {
+     "id": "Kw22x3",
+     "d_mm": 22,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw22x5",
+     "d_mm": 22,
+     "p_mm": 5
+    },
+    {
+     "id": "Kw22x8",
+     "d_mm": 22,
+     "p_mm": 8
+    },
+    {
+     "id": "Kw24x3",
+     "d_mm": 24,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw24x5",
+     "d_mm": 24,
+     "p_mm": 5
+    },
+    {
+     "id": "Kw24x8",
+     "d_mm": 24,
+     "p_mm": 8
+    },
+    {
+     "id": "Kw26x3",
+     "d_mm": 26,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw26x5",
+     "d_mm": 26,
+     "p_mm": 5
+    },
+    {
+     "id": "Kw26x8",
+     "d_mm": 26,
+     "p_mm": 8
+    },
+    {
+     "id": "Kw28x3",
+     "d_mm": 28,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw28x5",
+     "d_mm": 28,
+     "p_mm": 5
+    },
+    {
+     "id": "Kw28x8",
+     "d_mm": 28,
+     "p_mm": 8
+    },
+    {
+     "id": "Kw30x3",
+     "d_mm": 30,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw30x6",
+     "d_mm": 30,
+     "p_mm": 6
+    },
+    {
+     "id": "Kw30x10",
+     "d_mm": 30,
+     "p_mm": 10
+    },
+    {
+     "id": "Kw32x3",
+     "d_mm": 32,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw32x6",
+     "d_mm": 32,
+     "p_mm": 6
+    },
+    {
+     "id": "Kw32x10",
+     "d_mm": 32,
+     "p_mm": 10
+    },
+    {
+     "id": "Kw34x3",
+     "d_mm": 34,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw34x6",
+     "d_mm": 34,
+     "p_mm": 6
+    },
+    {
+     "id": "Kw34x10",
+     "d_mm": 34,
+     "p_mm": 10
+    },
+    {
+     "id": "Kw36x3",
+     "d_mm": 36,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw36x6",
+     "d_mm": 36,
+     "p_mm": 6
+    },
+    {
+     "id": "Kw36x10",
+     "d_mm": 36,
+     "p_mm": 10
+    },
+    {
+     "id": "Kw38x3",
+     "d_mm": 38,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw38x7",
+     "d_mm": 38,
+     "p_mm": 7
+    },
+    {
+     "id": "Kw38x10",
+     "d_mm": 38,
+     "p_mm": 10
+    },
+    {
+     "id": "Kw40x3",
+     "d_mm": 40,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw40x7",
+     "d_mm": 40,
+     "p_mm": 7
+    },
+    {
+     "id": "Kw40x10",
+     "d_mm": 40,
+     "p_mm": 10
+    },
+    {
+     "id": "Kw42x3",
+     "d_mm": 42,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw42x7",
+     "d_mm": 42,
+     "p_mm": 7
+    },
+    {
+     "id": "Kw42x10",
+     "d_mm": 42,
+     "p_mm": 10
+    },
+    {
+     "id": "Kw44x3",
+     "d_mm": 44,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw44x7",
+     "d_mm": 44,
+     "p_mm": 7
+    },
+    {
+     "id": "Kw44x12",
+     "d_mm": 44,
+     "p_mm": 12
+    },
+    {
+     "id": "Kw46x3",
+     "d_mm": 46,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw46x8",
+     "d_mm": 46,
+     "p_mm": 8
+    },
+    {
+     "id": "Kw46x12",
+     "d_mm": 46,
+     "p_mm": 12
+    },
+    {
+     "id": "Kw48x3",
+     "d_mm": 48,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw48x8",
+     "d_mm": 48,
+     "p_mm": 8
+    },
+    {
+     "id": "Kw48x12",
+     "d_mm": 48,
+     "p_mm": 12
+    },
+    {
+     "id": "Kw50x3",
+     "d_mm": 50,
+     "p_mm": 3
+    },
+    {
+     "id": "Kw50x8",
+     "d_mm": 50,
+     "p_mm": 8
+    },
+    {
+     "id": "Kw50x12",
+     "d_mm": 50,
+     "p_mm": 12
+    },
+    {
+     "id": "Kw85x4",
+     "d_mm": 85,
+     "p_mm": 4
+    },
+    {
+     "id": "Kw85x12",
+     "d_mm": 85,
+     "p_mm": 12
+    },
+    {
+     "id": "Kw85x18",
+     "d_mm": 85,
+     "p_mm": 18
+    },
+    {
+     "id": "Kw90x4",
+     "d_mm": 90,
+     "p_mm": 4
+    },
+    {
+     "id": "Kw90x12",
+     "d_mm": 90,
+     "p_mm": 12
+    },
+    {
+     "id": "Kw90x18",
+     "d_mm": 90,
+     "p_mm": 18
+    },
+    {
+     "id": "Kw95x4",
+     "d_mm": 95,
+     "p_mm": 4
+    },
+    {
+     "id": "Kw95x12",
+     "d_mm": 95,
+     "p_mm": 12
+    },
+    {
+     "id": "Kw95x18",
+     "d_mm": 95,
+     "p_mm": 18
+    },
+    {
+     "id": "Kw100x4",
+     "d_mm": 100,
+     "p_mm": 4
+    },
+    {
+     "id": "Kw100x12",
+     "d_mm": 100,
+     "p_mm": 12
+    },
+    {
+     "id": "Kw100x20",
+     "d_mm": 100,
+     "p_mm": 20
+    },
+    {
+     "id": "Kw120x6",
+     "d_mm": 120,
+     "p_mm": 6
+    },
+    {
+     "id": "Kw120x14",
+     "d_mm": 120,
+     "p_mm": 14
+    },
+    {
+     "id": "Kw120x22",
+     "d_mm": 120,
+     "p_mm": 22
+    },
+    {
+     "id": "Kw150x6",
+     "d_mm": 150,
+     "p_mm": 6
+    },
+    {
+     "id": "Kw150x16",
+     "d_mm": 150,
+     "p_mm": 16
+    },
+    {
+     "id": "Kw150x24",
+     "d_mm": 150,
+     "p_mm": 24
+    },
+    {
+     "id": "Kw200x8",
+     "d_mm": 200,
+     "p_mm": 8
+    },
+    {
+     "id": "Kw200x18",
+     "d_mm": 200,
+     "p_mm": 18
+    },
+    {
+     "id": "Kw200x32",
+     "d_mm": 200,
+     "p_mm": 32
+    }
+   ]
+  }
+ ],
+ "tylko_katalog": [
+  {
+   "id": "NPT/NPTF",
+   "powod": "Gwint stożkowy 1:16. Prototyp OCCT (helisa stożkowa jak FreeCAD 1.0.2, heightstyle): zewnętrzny poprawny, ubytek w granicach 3,5 %; wewnętrzny daje dwie bryły — w przygotowaniu."
+  },
+  {
+   "id": "R/Rc (BSPT, ISO 7-1)",
+   "powod": "Jak NPT: zarys Whitwortha na stożku 1:16; R zewnętrzny działa w prototypie, Rc wewnętrzny jeszcze nie."
+  },
+  {
+   "id": "NPS/NPSM",
+   "powod": "Średnice podziałowe zależne od NPT; brak zweryfikowanej tabeli."
+  },
+  {
+   "id": "MJ / UNJ",
+   "powod": "Zwiększony promień dna i rdzeń nakrętki; wymaga tabel ISO 5855 / SAE AS8879."
+  },
+  {
+   "id": "PCO 1881 / 1810, Bericap",
+   "powod": "Żeberka na 650–810°, najazd i pierścienie; osobny generator szyjek (dane BOSL2, BSD-2)."
+  },
+  {
+   "id": "Bagnety foto",
+   "powod": "Zaczepy segmentowe, nie gwint; brak geometrii zaczepów w źródłach."
+  },
+  {
+   "id": "Śruby kulowe",
+   "powod": "Posuw bez średnicy kulki i promieni bieżni nie określa geometrii."
+  }
+ ]
+}

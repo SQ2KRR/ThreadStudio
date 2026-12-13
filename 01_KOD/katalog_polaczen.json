@@ -1,0 +1,673 @@
+{
+  "wersja_schematu": 1,
+  "status": "Informacyjny. Brak generatora. Nie potwierdza pasowania, szczelności ani bezpieczeństwa.",
+  "uzupelnienia_bagnetow": {
+    "foto.bagnet.0": {
+      "odleglosc_rejestrowa_mm": 44,
+      "srednica_przeswitu_mm": 54,
+      "zdjecie": "canon_ef",
+      "zrodla": [
+        "https://downloads.canon.com/nw/camera/misc-pages/eos-r/pdf/canon_eos_r_white_paper.pdf",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "parametry ogólne producenta",
+      "liczba_zaczepow": 3,
+      "kat_montazu_deg": 60
+    },
+    "foto.bagnet.2": {
+      "odleglosc_rejestrowa_mm": 20,
+      "srednica_przeswitu_mm": 54,
+      "zdjecie": "canon_rf",
+      "zrodla": [
+        "https://downloads.canon.com/nw/camera/misc-pages/eos-r/pdf/canon_eos_r_white_paper.pdf",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "parametry ogólne producenta",
+      "liczba_zaczepow": 3,
+      "kat_montazu_deg": 60
+    },
+    "foto.bagnet.3": {
+      "odleglosc_rejestrowa_mm": 42,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": "foto_canon_fd",
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    "foto.bagnet.4": {
+      "odleglosc_rejestrowa_mm": 46.5,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": "nikon_f",
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    "foto.bagnet.5": {
+      "odleglosc_rejestrowa_mm": 16,
+      "srednica_przeswitu_mm": 55,
+      "zdjecie": "nikon_z",
+      "zrodla": [
+        "https://www.nikon.com/company/news/2018/0823_nikkor-z_01/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "parametry ogólne producenta"
+    },
+    "foto.bagnet.6": {
+      "odleglosc_rejestrowa_mm": 18,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": "sony_e",
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    "foto.bagnet.8": {
+      "odleglosc_rejestrowa_mm": null,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": "pentax_k",
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    "foto.bagnet.9": {
+      "odleglosc_rejestrowa_mm": 17.7,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": "fujifilm_x",
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    "foto.bagnet.10": {
+      "odleglosc_rejestrowa_mm": 26.7,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": null,
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    "foto.bagnet.11": {
+      "odleglosc_rejestrowa_mm": 19.25,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": "mft",
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    "foto.bagnet.12": {
+      "odleglosc_rejestrowa_mm": 27.8,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": "foto_leica_m_bagnet",
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    "foto.bagnet.14": {
+      "odleglosc_rejestrowa_mm": null,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": "foto_olympus_om",
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    "foto.bagnet.15": {
+      "odleglosc_rejestrowa_mm": null,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": "foto_minolta_sr_md",
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    "foto.bagnet.16": {
+      "odleglosc_rejestrowa_mm": null,
+      "srednica_przeswitu_mm": null,
+      "zdjecie": "foto_contax_yashica",
+      "zrodla": [
+        "https://lensmountcheck.com/flange-distance-chart/",
+        "https://github.com/Archive-663/lensMounts"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    }
+  },
+  "nowe": [
+    {
+      "id": "bagnet.pentacon_six",
+      "nazwa": "Pentacon Six",
+      "grupa": "bagnety",
+      "aliasy": [
+        "obiektyw",
+        "aparat",
+        "adapter"
+      ],
+      "odleglosc_rejestrowa_mm": 74.1,
+      "zrodla": [
+        "https://github.com/Archive-663/lensMounts",
+        "https://lensmountcheck.com/flange-distance-chart/"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    {
+      "id": "bagnet.mamiya_645",
+      "nazwa": "Mamiya 645",
+      "grupa": "bagnety",
+      "aliasy": [
+        "obiektyw",
+        "aparat",
+        "adapter"
+      ],
+      "odleglosc_rejestrowa_mm": 63.3,
+      "zrodla": [
+        "https://github.com/Archive-663/lensMounts",
+        "https://lensmountcheck.com/flange-distance-chart/"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    {
+      "id": "bagnet.olympus_pen_f",
+      "nazwa": "Olympus PEN F",
+      "grupa": "bagnety",
+      "aliasy": [
+        "obiektyw",
+        "aparat",
+        "adapter"
+      ],
+      "odleglosc_rejestrowa_mm": 28.95,
+      "zrodla": [
+        "https://github.com/Archive-663/lensMounts",
+        "https://lensmountcheck.com/flange-distance-chart/"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    {
+      "id": "bagnet.deckel_dkl",
+      "nazwa": "Deckel DKL",
+      "grupa": "bagnety",
+      "aliasy": [
+        "obiektyw",
+        "aparat",
+        "adapter"
+      ],
+      "odleglosc_rejestrowa_mm": null,
+      "zrodla": [
+        "https://github.com/Archive-663/lensMounts",
+        "https://lensmountcheck.com/flange-distance-chart/"
+      ],
+      "pewnosc": "dane referencyjne do odbioru"
+    },
+    {
+      "id": "opakowania.pco1881",
+      "nazwa": "PCO 1881",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "butelka",
+        "nakrętka",
+        "Coca Cola",
+        "napoje gazowane"
+      ],
+      "rozmiar_nominalny_mm": 28,
+      "podzialka_mm": 2.7,
+      "liczba_zaczepow": 1,
+      "zakres_deg": 650,
+      "wysokosc_szyjki_mm": 17,
+      "pewnosc": "częściowe dane referencyjne; sprawdź rysunek i konkretną szyjkę",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs",
+        "https://github.com/BelfrySCAD/BOSL2/blob/master/bottlecaps.scad"
+      ]
+    },
+    {
+      "id": "opakowania.pco1810",
+      "nazwa": "PCO 1810",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "butelka",
+        "nakrętka",
+        "Coca Cola",
+        "napoje gazowane"
+      ],
+      "rozmiar_nominalny_mm": 28,
+      "podzialka_mm": 3.18,
+      "liczba_zaczepow": 1,
+      "zakres_deg": 720,
+      "wysokosc_szyjki_mm": 21,
+      "pewnosc": "częściowe dane referencyjne; sprawdź rysunek i konkretną szyjkę",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs",
+        "https://github.com/BelfrySCAD/BOSL2/blob/master/bottlecaps.scad"
+      ]
+    },
+    {
+      "id": "opakowania.pco_1815",
+      "nazwa": "PCO 1815",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.pco_1816",
+      "nazwa": "PCO 1816",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.pco_1817",
+      "nazwa": "PCO 1817",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.pco_1820",
+      "nazwa": "PCO 1820",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.pco_1823",
+      "nazwa": "PCO 1823",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.pco_38",
+      "nazwa": "PCO 38",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.pcf_38p-1",
+      "nazwa": "PCF 38P-1",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.pcf_38p-4",
+      "nazwa": "PCF 38P-4",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.pcf_38p-5",
+      "nazwa": "PCF 38P-5",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.pcf_43p-1",
+      "nazwa": "PCF 43P-1",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.pcf_33p-1",
+      "nazwa": "PCF 33P-1",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.obrist_28_(18_mm)",
+      "nazwa": "Obrist 28 (18 mm)",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.obrist_28_(19_mm)",
+      "nazwa": "Obrist 28 (19 mm)",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "szyjka",
+        "nakrętka",
+        "butelka"
+      ],
+      "pewnosc": "indeks rysunków; brak kompletnych wymiarów",
+      "zrodla": [
+        "https://www.isbt.com/resources/isbt-threadspecs"
+      ]
+    },
+    {
+      "id": "opakowania.gme30.26",
+      "nazwa": "GME30.26 · 29/25-12,6-3/2,17",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "woda",
+        "butelka"
+      ],
+      "pewnosc": "oznaczenie katalogowe; wymiary wymagają pełnego rysunku",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.gme30.22",
+      "nazwa": "GME30.22 · 30/25-16,8-3/9",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "woda",
+        "butelka"
+      ],
+      "pewnosc": "oznaczenie katalogowe; wymiary wymagają pełnego rysunku",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.gme30.28",
+      "nazwa": "GME30.28 · 26/22-12-3/6,5",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "woda",
+        "butelka"
+      ],
+      "pewnosc": "oznaczenie katalogowe; wymiary wymagają pełnego rysunku",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.gme30.38",
+      "nazwa": "GME30.38 · 26/22-12-1/2,5",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "woda",
+        "butelka"
+      ],
+      "pewnosc": "oznaczenie katalogowe; wymiary wymagają pełnego rysunku",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.gme30.39",
+      "nazwa": "GME30.39 · 25/22-9,5-3/1,73",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "woda",
+        "butelka"
+      ],
+      "pewnosc": "oznaczenie katalogowe; wymiary wymagają pełnego rysunku",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.gme30.40",
+      "nazwa": "GME30.40 · 26/22-15,1-1/2,3",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "woda",
+        "butelka"
+      ],
+      "pewnosc": "oznaczenie katalogowe; wymiary wymagają pełnego rysunku",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.gme30.44",
+      "nazwa": "GME30.44 · 29/25-12,6-3/2,17",
+      "grupa": "opakowania",
+      "aliasy": [
+        "PET",
+        "woda",
+        "butelka"
+      ],
+      "pewnosc": "oznaczenie katalogowe; wymiary wymagają pełnego rysunku",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.gpi/spi_24-410",
+      "nazwa": "GPI/SPI 24-410",
+      "grupa": "opakowania",
+      "aliasy": [
+        "nakrętka",
+        "słoik",
+        "butelka",
+        "zamknięcie"
+      ],
+      "pewnosc": "do weryfikacji; brak pełnego profilu",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.gpi/spi_28-400",
+      "nazwa": "GPI/SPI 28-400",
+      "grupa": "opakowania",
+      "aliasy": [
+        "nakrętka",
+        "słoik",
+        "butelka",
+        "zamknięcie"
+      ],
+      "pewnosc": "do weryfikacji; brak pełnego profilu",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.gpi/spi_28-410",
+      "nazwa": "GPI/SPI 28-410",
+      "grupa": "opakowania",
+      "aliasy": [
+        "nakrętka",
+        "słoik",
+        "butelka",
+        "zamknięcie"
+      ],
+      "pewnosc": "do weryfikacji; brak pełnego profilu",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.gpi/spi_38-400",
+      "nazwa": "GPI/SPI 38-400",
+      "grupa": "opakowania",
+      "aliasy": [
+        "nakrętka",
+        "słoik",
+        "butelka",
+        "zamknięcie"
+      ],
+      "pewnosc": "do weryfikacji; brak pełnego profilu",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.twist-off_to_63",
+      "nazwa": "Twist-Off TO 63",
+      "grupa": "opakowania",
+      "aliasy": [
+        "nakrętka",
+        "słoik",
+        "butelka",
+        "zamknięcie"
+      ],
+      "pewnosc": "do weryfikacji; brak pełnego profilu",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.twist-off_to_82",
+      "nazwa": "Twist-Off TO 82",
+      "grupa": "opakowania",
+      "aliasy": [
+        "nakrętka",
+        "słoik",
+        "butelka",
+        "zamknięcie"
+      ],
+      "pewnosc": "do weryfikacji; brak pełnego profilu",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.ropp_28",
+      "nazwa": "ROPP 28",
+      "grupa": "opakowania",
+      "aliasy": [
+        "nakrętka",
+        "słoik",
+        "butelka",
+        "zamknięcie"
+      ],
+      "pewnosc": "do weryfikacji; brak pełnego profilu",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    },
+    {
+      "id": "opakowania.55_mm_zamknięcie_bidonu/dystrybutora",
+      "nazwa": "55 mm zamknięcie bidonu/dystrybutora",
+      "grupa": "opakowania",
+      "aliasy": [
+        "nakrętka",
+        "słoik",
+        "butelka",
+        "zamknięcie"
+      ],
+      "pewnosc": "do weryfikacji; brak pełnego profilu",
+      "zrodla": [
+        "https://cetie-standard.com/library.php?type=606"
+      ]
+    }
+  ]
+}
