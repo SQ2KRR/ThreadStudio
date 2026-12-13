@@ -13,7 +13,7 @@
 
 ## Thread profiles / Zarysy gwintów
 
-| Metric / Unified (UNC) | Trapezoidal / Tr | ACME | Round / Rd |
+| Unified / UNC | Trapezoidal / Tr | ACME | Round / Rd |
 |:---:|:---:|:---:|:---:|
 | <img src="grafiki/profile/auto/UNC.svg" width="180" alt="UNC profile"> | <img src="grafiki/profile/tr.svg" width="180" alt="Tr profile"> | <img src="grafiki/profile/auto/ACME.svg" width="180" alt="ACME profile"> | <img src="grafiki/profile/auto/Rd.svg" width="180" alt="Rd profile"> |
 
